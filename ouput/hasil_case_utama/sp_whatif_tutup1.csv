@@ -1,0 +1,11 @@
+Ruas ditutup,Bobot (km),Jarak A–F baru (km),Selisih (km),Jalur optimal baru
+A–B,4,13,0,A–C–B–E–F | A–C–B–D–E–F
+A–C,2,14,1,A–B–E–F | A–B–D–E–F
+B–C,1,14,1,A–B–E–F | A–B–D–E–F
+B–D,5,13,0,A–C–B–E–F
+C–D,8,13,0,A–C–B–E–F | A–C–B–D–E–F
+C–E,10,13,0,A–C–B–E–F | A–C–B–D–E–F
+D–E,2,13,0,A–C–B–E–F
+D–F,6,13,0,A–C–B–E–F | A–C–B–D–E–F
+E–F,3,14,1,A–C–B–D–F
+B–E,7,13,0,A–C–B–D–E–F

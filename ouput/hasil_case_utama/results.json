@@ -1,0 +1,1476 @@
+{
+ "antrian": {
+  "mm1": {
+   "c": 1,
+   "lam": 12.0,
+   "mu": 15.0,
+   "rho": 0.8,
+   "P0": 0.19999999999999996,
+   "Lq": 3.2000000000000015,
+   "L": 4.000000000000001,
+   "Wq_jam": 0.26666666666666666,
+   "W_jam": 0.3333333333333333,
+   "Wq_menit": 16.0,
+   "W_menit": 20.0,
+   "biaya_server": 30.0,
+   "biaya_tunggu": 160.00000000000009,
+   "biaya_total": 190.00000000000009
+  },
+  "mm2": {
+   "c": 2,
+   "lam": 12.0,
+   "mu": 15.0,
+   "rho": 0.4,
+   "P0": 0.42857142857142855,
+   "Lq": 0.1523809523809524,
+   "L": 0.9523809523809523,
+   "Wq_jam": 0.0126984126984127,
+   "W_jam": 0.07936507936507936,
+   "Wq_menit": 0.761904761904762,
+   "W_menit": 4.761904761904762,
+   "a": 0.8,
+   "jumlah_1": 1.8,
+   "jumlah_2": 0.5333333333333334,
+   "biaya_server": 60.0,
+   "biaya_tunggu": 7.6190476190476195,
+   "biaya_total": 67.61904761904762
+  },
+  "mm3": {
+   "c": 3,
+   "lam": 12.0,
+   "mu": 15.0,
+   "rho": 0.26666666666666666,
+   "P0": 0.44715447154471544,
+   "Lq": 0.01892091648189209,
+   "L": 0.818920916481892,
+   "Wq_jam": 0.0015767430401576743,
+   "W_jam": 0.06824340970682434,
+   "Wq_menit": 0.09460458240946046,
+   "W_menit": 4.094604582409461,
+   "a": 0.8,
+   "jumlah_1": 2.12,
+   "jumlah_2": 0.11636363636363638,
+   "biaya_server": 90.0,
+   "biaya_tunggu": 0.9460458240946046,
+   "biaya_total": 90.94604582409461
+  },
+  "mm4": {
+   "c": 4,
+   "lam": 12.0,
+   "mu": 15.0,
+   "rho": 0.2,
+   "P0": 0.44910179640718567,
+   "Lq": 0.0023952095808383233,
+   "L": 0.8023952095808384,
+   "Wq_jam": 0.0001996007984031936,
+   "W_jam": 0.06686626746506986,
+   "Wq_menit": 0.011976047904191616,
+   "W_menit": 4.0119760479041915,
+   "a": 0.8,
+   "jumlah_1": 2.2053333333333334,
+   "jumlah_2": 0.021333333333333333,
+   "biaya_server": 120.0,
+   "biaya_tunggu": 0.11976047904191617,
+   "biaya_total": 120.11976047904191
+  },
+  "sim1": {
+   "Wq_menit": 16.113744334758096,
+   "Lq": 3.222748866951619,
+   "W_menit": 20.113744334758096,
+   "n": 1000000,
+   "seed": 2026
+  },
+  "sim2": {
+   "Wq_menit": 0.7697555948808561,
+   "Lq": 0.1539511189761712,
+   "W_menit": 4.7697555948808565,
+   "n": 1000000,
+   "seed": 2026
+  },
+  "whatif": [
+   {
+    "lam": 12,
+    "c": 1,
+    "rho": 0.8,
+    "Lq": 3.200000000000001,
+    "Wq_menit": 16.000000000000007,
+    "W_menit": 20.000000000000007,
+    "biaya_total": 190.00000000000006,
+    "stabil": true
+   },
+   {
+    "lam": 12,
+    "c": 2,
+    "rho": 0.4,
+    "Lq": 0.1523809523809524,
+    "Wq_menit": 0.761904761904762,
+    "W_menit": 4.761904761904762,
+    "biaya_total": 67.61904761904762,
+    "stabil": true
+   },
+   {
+    "lam": 12,
+    "c": 3,
+    "rho": 0.26666666666666666,
+    "Lq": 0.01892091648189209,
+    "Wq_menit": 0.09460458240946046,
+    "W_menit": 4.094604582409461,
+    "biaya_total": 90.94604582409461,
+    "stabil": true
+   },
+   {
+    "lam": 13,
+    "c": 1,
+    "rho": 0.8666666666666667,
+    "Lq": 5.633333333333335,
+    "Wq_menit": 26.000000000000007,
+    "W_menit": 30.000000000000007,
+    "biaya_total": 311.66666666666674,
+    "stabil": true
+   },
+   {
+    "lam": 13,
+    "c": 2,
+    "rho": 0.43333333333333335,
+    "Lq": 0.2003647970816234,
+    "Wq_menit": 0.9247606019151849,
+    "W_menit": 4.924760601915184,
+    "biaya_total": 70.01823985408117,
+    "stabil": true
+   },
+   {
+    "lam": 13,
+    "c": 3,
+    "rho": 0.28888888888888886,
+    "Lq": 0.02588172393794403,
+    "Wq_menit": 0.11945411048281859,
+    "W_menit": 4.119454110482819,
+    "biaya_total": 91.2940861968972,
+    "stabil": true
+   },
+   {
+    "lam": 14,
+    "c": 1,
+    "rho": 0.9333333333333333,
+    "Lq": 13.06666666666667,
+    "Wq_menit": 56.000000000000014,
+    "W_menit": 60.000000000000014,
+    "biaya_total": 683.3333333333335,
+    "stabil": true
+   },
+   {
+    "lam": 14,
+    "c": 2,
+    "rho": 0.4666666666666667,
+    "Lq": 0.2598484848484849,
+    "Wq_menit": 1.1136363636363638,
+    "W_menit": 5.113636363636364,
+    "biaya_total": 72.99242424242425,
+    "stabil": true
+   },
+   {
+    "lam": 14,
+    "c": 3,
+    "rho": 0.3111111111111111,
+    "Lq": 0.03462491775500456,
+    "Wq_menit": 0.14839250466430526,
+    "W_menit": 4.148392504664305,
+    "biaya_total": 91.73124588775023,
+    "stabil": true
+   },
+   {
+    "lam": 14.5,
+    "c": 1,
+    "rho": 0.9666666666666667,
+    "Lq": 28.03333333333334,
+    "Wq_menit": 116.00000000000003,
+    "W_menit": 120.00000000000003,
+    "biaya_total": 1431.666666666667,
+    "stabil": true
+   },
+   {
+    "lam": 14.5,
+    "c": 2,
+    "rho": 0.48333333333333334,
+    "Lq": 0.2946599009302888,
+    "Wq_menit": 1.2192823486770572,
+    "W_menit": 5.219282348677057,
+    "biaya_total": 74.73299504651445,
+    "stabil": true
+   },
+   {
+    "lam": 14.5,
+    "c": 3,
+    "rho": 0.32222222222222224,
+    "Lq": 0.039758497040096284,
+    "Wq_menit": 0.16451791878660532,
+    "W_menit": 4.164517918786606,
+    "biaya_total": 91.98792485200481,
+    "stabil": true
+   },
+   {
+    "lam": 18,
+    "c": 1,
+    "rho": 1.2,
+    "Lq": null,
+    "Wq_menit": null,
+    "W_menit": null,
+    "biaya_total": null,
+    "stabil": false
+   },
+   {
+    "lam": 18,
+    "c": 2,
+    "rho": 0.6,
+    "Lq": 0.6749999999999998,
+    "Wq_menit": 2.2499999999999996,
+    "W_menit": 6.249999999999999,
+    "biaya_total": 93.75,
+    "stabil": true
+   },
+   {
+    "lam": 18,
+    "c": 3,
+    "rho": 0.4,
+    "Lq": 0.09411764705882353,
+    "Wq_menit": 0.3137254901960784,
+    "W_menit": 4.313725490196078,
+    "biaya_total": 94.70588235294117,
+    "stabil": true
+   }
+  ],
+  "lam_aman": {
+   "1": 12.0,
+   "2": 24.0,
+   "3": 36.00000000000001
+  },
+  "persen_turun_Wq": 95.23809523809523,
+  "persen_turun_Lq": 95.23809523809524
+ },
+ "shortest_path": {
+  "log": [
+   {
+    "iterasi": 0,
+    "dipilih": "-",
+    "jarak": {
+     "A": 0,
+     "B": null,
+     "C": null,
+     "D": null,
+     "E": null,
+     "F": null
+    },
+    "pred": {
+     "A": null,
+     "B": null,
+     "C": null,
+     "D": null,
+     "E": null,
+     "F": null
+    },
+    "tetap": [],
+    "relaksasi": []
+   },
+   {
+    "iterasi": 1,
+    "dipilih": "A",
+    "jarak": {
+     "A": 0,
+     "B": 4,
+     "C": 2,
+     "D": null,
+     "E": null,
+     "F": null
+    },
+    "pred": {
+     "A": null,
+     "B": "A",
+     "C": "A",
+     "D": null,
+     "E": null,
+     "F": null
+    },
+    "tetap": [
+     "A"
+    ],
+    "relaksasi": [
+     [
+      "B",
+      null,
+      4,
+      "diperbarui"
+     ],
+     [
+      "C",
+      null,
+      2,
+      "diperbarui"
+     ]
+    ]
+   },
+   {
+    "iterasi": 2,
+    "dipilih": "C",
+    "jarak": {
+     "A": 0,
+     "B": 3,
+     "C": 2,
+     "D": 10,
+     "E": 12,
+     "F": null
+    },
+    "pred": {
+     "A": null,
+     "B": "C",
+     "C": "A",
+     "D": "C",
+     "E": "C",
+     "F": null
+    },
+    "tetap": [
+     "A",
+     "C"
+    ],
+    "relaksasi": [
+     [
+      "B",
+      4,
+      3,
+      "diperbarui"
+     ],
+     [
+      "D",
+      null,
+      10,
+      "diperbarui"
+     ],
+     [
+      "E",
+      null,
+      12,
+      "diperbarui"
+     ]
+    ]
+   },
+   {
+    "iterasi": 3,
+    "dipilih": "B",
+    "jarak": {
+     "A": 0,
+     "B": 3,
+     "C": 2,
+     "D": 8,
+     "E": 10,
+     "F": null
+    },
+    "pred": {
+     "A": null,
+     "B": "C",
+     "C": "A",
+     "D": "B",
+     "E": "B",
+     "F": null
+    },
+    "tetap": [
+     "A",
+     "C",
+     "B"
+    ],
+    "relaksasi": [
+     [
+      "D",
+      10,
+      8,
+      "diperbarui"
+     ],
+     [
+      "E",
+      12,
+      10,
+      "diperbarui"
+     ]
+    ]
+   },
+   {
+    "iterasi": 4,
+    "dipilih": "D",
+    "jarak": {
+     "A": 0,
+     "B": 3,
+     "C": 2,
+     "D": 8,
+     "E": 10,
+     "F": 14
+    },
+    "pred": {
+     "A": null,
+     "B": "C",
+     "C": "A",
+     "D": "B",
+     "E": "B",
+     "F": "D"
+    },
+    "tetap": [
+     "A",
+     "C",
+     "B",
+     "D"
+    ],
+    "relaksasi": [
+     [
+      "E",
+      10,
+      10,
+      "tidak berubah"
+     ],
+     [
+      "F",
+      null,
+      14,
+      "diperbarui"
+     ]
+    ]
+   },
+   {
+    "iterasi": 5,
+    "dipilih": "E",
+    "jarak": {
+     "A": 0,
+     "B": 3,
+     "C": 2,
+     "D": 8,
+     "E": 10,
+     "F": 13
+    },
+    "pred": {
+     "A": null,
+     "B": "C",
+     "C": "A",
+     "D": "B",
+     "E": "B",
+     "F": "E"
+    },
+    "tetap": [
+     "A",
+     "C",
+     "B",
+     "D",
+     "E"
+    ],
+    "relaksasi": [
+     [
+      "F",
+      14,
+      13,
+      "diperbarui"
+     ]
+    ]
+   },
+   {
+    "iterasi": 6,
+    "dipilih": "F",
+    "jarak": {
+     "A": 0,
+     "B": 3,
+     "C": 2,
+     "D": 8,
+     "E": 10,
+     "F": 13
+    },
+    "pred": {
+     "A": null,
+     "B": "C",
+     "C": "A",
+     "D": "B",
+     "E": "B",
+     "F": "E"
+    },
+    "tetap": [
+     "A",
+     "C",
+     "B",
+     "D",
+     "E",
+     "F"
+    ],
+    "relaksasi": []
+   }
+  ],
+  "jarak_final": {
+   "A": 0,
+   "B": 3,
+   "C": 2,
+   "D": 8,
+   "E": 10,
+   "F": 13
+  },
+  "pred_final": {
+   "A": null,
+   "B": "C",
+   "C": "A",
+   "D": "B",
+   "E": "B",
+   "F": "E"
+  },
+  "jalur_dijkstra": [
+   "A",
+   "C",
+   "B",
+   "E",
+   "F"
+  ],
+  "total": 13,
+  "semua_jalur": [
+   {
+    "jalur": [
+     "A",
+     "C",
+     "B",
+     "E",
+     "F"
+    ],
+    "jarak": 13
+   },
+   {
+    "jalur": [
+     "A",
+     "C",
+     "B",
+     "D",
+     "E",
+     "F"
+    ],
+    "jarak": 13
+   },
+   {
+    "jalur": [
+     "A",
+     "B",
+     "E",
+     "F"
+    ],
+    "jarak": 14
+   },
+   {
+    "jalur": [
+     "A",
+     "B",
+     "D",
+     "E",
+     "F"
+    ],
+    "jarak": 14
+   },
+   {
+    "jalur": [
+     "A",
+     "C",
+     "B",
+     "D",
+     "F"
+    ],
+    "jarak": 14
+   },
+   {
+    "jalur": [
+     "A",
+     "B",
+     "D",
+     "F"
+    ],
+    "jarak": 15
+   },
+   {
+    "jalur": [
+     "A",
+     "C",
+     "E",
+     "F"
+    ],
+    "jarak": 15
+   },
+   {
+    "jalur": [
+     "A",
+     "C",
+     "D",
+     "E",
+     "F"
+    ],
+    "jarak": 15
+   },
+   {
+    "jalur": [
+     "A",
+     "C",
+     "D",
+     "F"
+    ],
+    "jarak": 16
+   },
+   {
+    "jalur": [
+     "A",
+     "B",
+     "C",
+     "E",
+     "F"
+    ],
+    "jarak": 18
+   },
+   {
+    "jalur": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "F"
+    ],
+    "jarak": 18
+   },
+   {
+    "jalur": [
+     "A",
+     "C",
+     "B",
+     "E",
+     "D",
+     "F"
+    ],
+    "jarak": 18
+   },
+   {
+    "jalur": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "F"
+    ],
+    "jarak": 19
+   },
+   {
+    "jalur": [
+     "A",
+     "B",
+     "E",
+     "D",
+     "F"
+    ],
+    "jarak": 19
+   },
+   {
+    "jalur": [
+     "A",
+     "C",
+     "E",
+     "D",
+     "F"
+    ],
+    "jarak": 20
+   },
+   {
+    "jalur": [
+     "A",
+     "B",
+     "C",
+     "E",
+     "D",
+     "F"
+    ],
+    "jarak": 23
+   },
+   {
+    "jalur": [
+     "A",
+     "C",
+     "D",
+     "B",
+     "E",
+     "F"
+    ],
+    "jarak": 25
+   },
+   {
+    "jalur": [
+     "A",
+     "B",
+     "D",
+     "C",
+     "E",
+     "F"
+    ],
+    "jarak": 30
+   },
+   {
+    "jalur": [
+     "A",
+     "C",
+     "E",
+     "B",
+     "D",
+     "F"
+    ],
+    "jarak": 30
+   },
+   {
+    "jalur": [
+     "A",
+     "B",
+     "E",
+     "C",
+     "D",
+     "F"
+    ],
+    "jarak": 35
+   }
+  ],
+  "optimal_semua": [
+   {
+    "jalur": [
+     "A",
+     "C",
+     "B",
+     "E",
+     "F"
+    ],
+    "jarak": 13
+   },
+   {
+    "jalur": [
+     "A",
+     "C",
+     "B",
+     "D",
+     "E",
+     "F"
+    ],
+    "jarak": 13
+   }
+  ],
+  "tutup1": [
+   {
+    "ruas": "A-B",
+    "bobot": 4,
+    "jarak_baru": 13,
+    "selisih": 0,
+    "jalur": [
+     "A",
+     "C",
+     "B",
+     "E",
+     "F"
+    ]
+   },
+   {
+    "ruas": "A-C",
+    "bobot": 2,
+    "jarak_baru": 14,
+    "selisih": 1,
+    "jalur": [
+     "A",
+     "B",
+     "E",
+     "F"
+    ]
+   },
+   {
+    "ruas": "B-C",
+    "bobot": 1,
+    "jarak_baru": 14,
+    "selisih": 1,
+    "jalur": [
+     "A",
+     "B",
+     "E",
+     "F"
+    ]
+   },
+   {
+    "ruas": "B-D",
+    "bobot": 5,
+    "jarak_baru": 13,
+    "selisih": 0,
+    "jalur": [
+     "A",
+     "C",
+     "B",
+     "E",
+     "F"
+    ]
+   },
+   {
+    "ruas": "C-D",
+    "bobot": 8,
+    "jarak_baru": 13,
+    "selisih": 0,
+    "jalur": [
+     "A",
+     "C",
+     "B",
+     "E",
+     "F"
+    ]
+   },
+   {
+    "ruas": "C-E",
+    "bobot": 10,
+    "jarak_baru": 13,
+    "selisih": 0,
+    "jalur": [
+     "A",
+     "C",
+     "B",
+     "E",
+     "F"
+    ]
+   },
+   {
+    "ruas": "D-E",
+    "bobot": 2,
+    "jarak_baru": 13,
+    "selisih": 0,
+    "jalur": [
+     "A",
+     "C",
+     "B",
+     "E",
+     "F"
+    ]
+   },
+   {
+    "ruas": "D-F",
+    "bobot": 6,
+    "jarak_baru": 13,
+    "selisih": 0,
+    "jalur": [
+     "A",
+     "C",
+     "B",
+     "E",
+     "F"
+    ]
+   },
+   {
+    "ruas": "E-F",
+    "bobot": 3,
+    "jarak_baru": 14,
+    "selisih": 1,
+    "jalur": [
+     "A",
+     "C",
+     "B",
+     "D",
+     "F"
+    ]
+   },
+   {
+    "ruas": "B-E",
+    "bobot": 7,
+    "jarak_baru": 13,
+    "selisih": 0,
+    "jalur": [
+     "A",
+     "C",
+     "B",
+     "D",
+     "E",
+     "F"
+    ]
+   }
+  ],
+  "tutup2_putus": [
+   "A-B & A-C",
+   "D-F & E-F"
+  ],
+  "tutup2_terburuk": {
+   "ruas": "B-D & E-F",
+   "jarak_baru": 16,
+   "selisih": 3,
+   "putus": false
+  },
+  "ruas_umum": [
+   "A-C",
+   "B-C",
+   "E-F"
+  ],
+  "whatif_bc": {
+   "jarak": 14,
+   "jalur": [
+    "A",
+    "B",
+    "E",
+    "F"
+   ],
+   "optimal": [
+    {
+     "jalur": [
+      "A",
+      "B",
+      "E",
+      "F"
+     ],
+     "jarak": 14
+    },
+    {
+     "jalur": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "F"
+     ],
+     "jarak": 14
+    }
+   ]
+  }
+ },
+ "max_flow": {
+  "total": 18.0,
+  "log": [
+   {
+    "iterasi": 1,
+    "jalur": [
+     "S",
+     "A",
+     "C",
+     "T"
+    ],
+    "sisa": [
+     [
+      "S",
+      "A",
+      10.0
+     ],
+     [
+      "A",
+      "C",
+      7.0
+     ],
+     [
+      "C",
+      "T",
+      8.0
+     ]
+    ],
+    "bottleneck": 7.0,
+    "total": 7.0
+   },
+   {
+    "iterasi": 2,
+    "jalur": [
+     "S",
+     "B",
+     "C",
+     "T"
+    ],
+    "sisa": [
+     [
+      "S",
+      "B",
+      8.0
+     ],
+     [
+      "B",
+      "C",
+      3.0
+     ],
+     [
+      "C",
+      "T",
+      1.0
+     ]
+    ],
+    "bottleneck": 1.0,
+    "total": 8.0
+   },
+   {
+    "iterasi": 3,
+    "jalur": [
+     "S",
+     "B",
+     "D",
+     "T"
+    ],
+    "sisa": [
+     [
+      "S",
+      "B",
+      7.0
+     ],
+     [
+      "B",
+      "D",
+      9.0
+     ],
+     [
+      "D",
+      "T",
+      12.0
+     ]
+    ],
+    "bottleneck": 7.0,
+    "total": 15.0
+   },
+   {
+    "iterasi": 4,
+    "jalur": [
+     "S",
+     "A",
+     "B",
+     "D",
+     "T"
+    ],
+    "sisa": [
+     [
+      "S",
+      "A",
+      3.0
+     ],
+     [
+      "A",
+      "B",
+      5.0
+     ],
+     [
+      "B",
+      "D",
+      2.0
+     ],
+     [
+      "D",
+      "T",
+      5.0
+     ]
+    ],
+    "bottleneck": 2.0,
+    "total": 17.0
+   },
+   {
+    "iterasi": 5,
+    "jalur": [
+     "S",
+     "A",
+     "B",
+     "C",
+     "D",
+     "T"
+    ],
+    "sisa": [
+     [
+      "S",
+      "A",
+      1.0
+     ],
+     [
+      "A",
+      "B",
+      3.0
+     ],
+     [
+      "B",
+      "C",
+      2.0
+     ],
+     [
+      "C",
+      "D",
+      4.0
+     ],
+     [
+      "D",
+      "T",
+      3.0
+     ]
+    ],
+    "bottleneck": 1.0,
+    "total": 18.0
+   }
+  ],
+  "aliran": {
+   "S-A": 10.0,
+   "S-B": 8.0,
+   "A-B": 3.0,
+   "A-C": 7.0,
+   "B-C": 2.0,
+   "B-D": 9.0,
+   "C-D": 1.0,
+   "C-T": 8.0,
+   "D-T": 10.0
+  },
+  "tabel_aliran": [
+   {
+    "busur": "S-A",
+    "kapasitas": 10,
+    "aliran": 10.0,
+    "residual_maju": 0.0,
+    "residual_balik": 10.0,
+    "utilisasi": 100.0,
+    "jenuh": true
+   },
+   {
+    "busur": "S-B",
+    "kapasitas": 8,
+    "aliran": 8.0,
+    "residual_maju": 0.0,
+    "residual_balik": 8.0,
+    "utilisasi": 100.0,
+    "jenuh": true
+   },
+   {
+    "busur": "A-B",
+    "kapasitas": 5,
+    "aliran": 3.0,
+    "residual_maju": 2.0,
+    "residual_balik": 3.0,
+    "utilisasi": 60.0,
+    "jenuh": false
+   },
+   {
+    "busur": "A-C",
+    "kapasitas": 7,
+    "aliran": 7.0,
+    "residual_maju": 0.0,
+    "residual_balik": 7.0,
+    "utilisasi": 100.0,
+    "jenuh": true
+   },
+   {
+    "busur": "B-C",
+    "kapasitas": 3,
+    "aliran": 2.0,
+    "residual_maju": 1.0,
+    "residual_balik": 2.0,
+    "utilisasi": 66.66666666666666,
+    "jenuh": false
+   },
+   {
+    "busur": "B-D",
+    "kapasitas": 9,
+    "aliran": 9.0,
+    "residual_maju": 0.0,
+    "residual_balik": 9.0,
+    "utilisasi": 100.0,
+    "jenuh": true
+   },
+   {
+    "busur": "C-D",
+    "kapasitas": 4,
+    "aliran": 1.0,
+    "residual_maju": 3.0,
+    "residual_balik": 1.0,
+    "utilisasi": 25.0,
+    "jenuh": false
+   },
+   {
+    "busur": "C-T",
+    "kapasitas": 8,
+    "aliran": 8.0,
+    "residual_maju": 0.0,
+    "residual_balik": 8.0,
+    "utilisasi": 100.0,
+    "jenuh": true
+   },
+   {
+    "busur": "D-T",
+    "kapasitas": 12,
+    "aliran": 10.0,
+    "residual_maju": 2.0,
+    "residual_balik": 10.0,
+    "utilisasi": 83.33333333333334,
+    "jenuh": false
+   }
+  ],
+  "sisi_S": [
+   "S"
+  ],
+  "potong": [
+   {
+    "busur": "S-A",
+    "kapasitas": 10
+   },
+   {
+    "busur": "S-B",
+    "kapasitas": 8
+   }
+  ],
+  "kapasitas_potong": 18,
+  "semua_potong": [
+   {
+    "sisi_S": [
+     "S"
+    ],
+    "kapasitas": 18
+   },
+   {
+    "sisi_S": [
+     "A",
+     "B",
+     "S"
+    ],
+    "kapasitas": 19
+   },
+   {
+    "sisi_S": [
+     "A",
+     "S"
+    ],
+    "kapasitas": 20
+   },
+   {
+    "sisi_S": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "S"
+    ],
+    "kapasitas": 20
+   },
+   {
+    "sisi_S": [
+     "A",
+     "B",
+     "C",
+     "S"
+    ],
+    "kapasitas": 21
+   },
+   {
+    "sisi_S": [
+     "B",
+     "S"
+    ],
+    "kapasitas": 22
+   },
+   {
+    "sisi_S": [
+     "A",
+     "B",
+     "D",
+     "S"
+    ],
+    "kapasitas": 22
+   },
+   {
+    "sisi_S": [
+     "A",
+     "C",
+     "S"
+    ],
+    "kapasitas": 25
+   },
+   {
+    "sisi_S": [
+     "B",
+     "D",
+     "S"
+    ],
+    "kapasitas": 25
+   },
+   {
+    "sisi_S": [
+     "C",
+     "S"
+    ],
+    "kapasitas": 30
+   },
+   {
+    "sisi_S": [
+     "D",
+     "S"
+    ],
+    "kapasitas": 30
+   },
+   {
+    "sisi_S": [
+     "B",
+     "C",
+     "D",
+     "S"
+    ],
+    "kapasitas": 30
+   },
+   {
+    "sisi_S": [
+     "B",
+     "C",
+     "S"
+    ],
+    "kapasitas": 31
+   },
+   {
+    "sisi_S": [
+     "A",
+     "D",
+     "S"
+    ],
+    "kapasitas": 32
+   },
+   {
+    "sisi_S": [
+     "A",
+     "C",
+     "D",
+     "S"
+    ],
+    "kapasitas": 33
+   },
+   {
+    "sisi_S": [
+     "C",
+     "D",
+     "S"
+    ],
+    "kapasitas": 38
+   }
+  ],
+  "lp_value": 18.0,
+  "sensitivitas": [
+   {
+    "busur": "S-A",
+    "kapasitas": 10,
+    "maxflow_plus1": 19.0,
+    "maxflow_plus5": 19.0,
+    "maxflow_tutup": 8.0
+   },
+   {
+    "busur": "S-B",
+    "kapasitas": 8,
+    "maxflow_plus1": 19.0,
+    "maxflow_plus5": 19.0,
+    "maxflow_tutup": 10.0
+   },
+   {
+    "busur": "A-B",
+    "kapasitas": 5,
+    "maxflow_plus1": 18.0,
+    "maxflow_plus5": 18.0,
+    "maxflow_tutup": 15.0
+   },
+   {
+    "busur": "A-C",
+    "kapasitas": 7,
+    "maxflow_plus1": 18.0,
+    "maxflow_plus5": 18.0,
+    "maxflow_tutup": 12.0
+   },
+   {
+    "busur": "B-C",
+    "kapasitas": 3,
+    "maxflow_plus1": 18.0,
+    "maxflow_plus5": 18.0,
+    "maxflow_tutup": 16.0
+   },
+   {
+    "busur": "B-D",
+    "kapasitas": 9,
+    "maxflow_plus1": 18.0,
+    "maxflow_plus5": 18.0,
+    "maxflow_tutup": 10.0
+   },
+   {
+    "busur": "C-D",
+    "kapasitas": 4,
+    "maxflow_plus1": 18.0,
+    "maxflow_plus5": 18.0,
+    "maxflow_tutup": 17.0
+   },
+   {
+    "busur": "C-T",
+    "kapasitas": 8,
+    "maxflow_plus1": 18.0,
+    "maxflow_plus5": 18.0,
+    "maxflow_tutup": 12.0
+   },
+   {
+    "busur": "D-T",
+    "kapasitas": 12,
+    "maxflow_plus1": 18.0,
+    "maxflow_plus5": 18.0,
+    "maxflow_tutup": 8.0
+   }
+  ],
+  "skenario": {
+   "A. S-A +5 (hanya bottleneck S-A)": {
+    "perubahan": {
+     "S-A": 5
+    },
+    "maxflow": 19.0,
+    "gain": 1.0,
+    "potong": [
+     "A-C",
+     "B-C",
+     "B-D"
+    ],
+    "kapasitas_potong": 19
+   },
+   "B. S-A +5 dan S-B +5 (seluruh potongan sumber)": {
+    "perubahan": {
+     "S-A": 5,
+     "S-B": 5
+    },
+    "maxflow": 19.0,
+    "gain": 1.0,
+    "potong": [
+     "A-C",
+     "B-C",
+     "B-D"
+    ],
+    "kapasitas_potong": 19
+   },
+   "C. S-A +1 (tambah 1 unit saja)": {
+    "perubahan": {
+     "S-A": 1
+    },
+    "maxflow": 19.0,
+    "gain": 1.0,
+    "potong": [
+     "S-A",
+     "S-B"
+    ],
+    "kapasitas_potong": 19
+   }
+  },
+  "ekspansi": [
+   {
+    "target": 19,
+    "tambahan_total": 1.0,
+    "rincian": {
+     "S-B": 1.0
+    },
+    "maxflow_cek": 19.0
+   },
+   {
+    "target": 20,
+    "tambahan_total": 3.0,
+    "rincian": {
+     "S-B": 2.0,
+     "A-C": 1.0
+    },
+    "maxflow_cek": 20.0
+   },
+   {
+    "target": 21,
+    "tambahan_total": 6.0,
+    "rincian": {
+     "S-B": 3.0,
+     "A-C": 2.0,
+     "C-T": 1.0
+    },
+    "maxflow_cek": 21.0
+   },
+   {
+    "target": 22,
+    "tambahan_total": 9.0,
+    "rincian": {
+     "S-B": 4.0,
+     "A-C": 3.0,
+     "C-T": 2.0
+    },
+    "maxflow_cek": 22.0
+   }
+  ]
+ }
+}

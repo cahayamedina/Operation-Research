@@ -1,0 +1,21 @@
+jalur,jarak
+A -> C -> B -> E -> F,13
+A -> C -> B -> D -> E -> F,13
+A -> B -> E -> F,14
+A -> B -> D -> E -> F,14
+A -> C -> B -> D -> F,14
+A -> B -> D -> F,15
+A -> C -> E -> F,15
+A -> C -> D -> E -> F,15
+A -> C -> D -> F,16
+A -> B -> C -> E -> F,18
+A -> B -> C -> D -> E -> F,18
+A -> C -> B -> E -> D -> F,18
+A -> B -> C -> D -> F,19
+A -> B -> E -> D -> F,19
+A -> C -> E -> D -> F,20
+A -> B -> C -> E -> D -> F,23
+A -> C -> D -> B -> E -> F,25
+A -> B -> D -> C -> E -> F,30
+A -> C -> E -> B -> D -> F,30
+A -> B -> E -> C -> D -> F,35

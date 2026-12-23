@@ -1,0 +1,10 @@
+Busur,Kapasitas,Aliran maks. jika +1,Aliran maks. jika +5,Aliran maks. jika ditutup,Penurunan jika ditutup
+S–A,10,19,19,8,10
+S–B,8,19,19,10,8
+A–B,5,18,18,15,3
+A–C,7,18,18,12,6
+B–C,3,18,18,16,2
+B–D,9,18,18,10,8
+C–D,4,18,18,17,1
+C–T,8,18,18,12,6
+D–T,12,18,18,8,10

@@ -1,0 +1,8 @@
+ID Rute,Sumber Data,Total Jarak (km),Estimasi Waktu (mnt),Jumlah Ruas,Iterasi Dijkstra,Jalan Utama Dilewati,Karakteristik
+OSM-R1,OpenStreetMap (Dijkstra),13.986,N/A (optimasi jarak),108,9556,Jalan H Nibon -> Jalan Trembesi -> Jalan Kapuk Timur -> Jalan Kenari -> Jalan Kenari Raya -> Jalan Kenari ...,Terpendek global
+OSM-R2,OpenStreetMap (Dijkstra),15.827,N/A (optimasi jarak),138,9696,"Jalan Permata 1 -> Jalan Irian -> Jalan Deltamas Boulevard, Cikarang -> Jalan Deltamas Boulevard",+1.84 km dari optimal
+OSM-R3,OpenStreetMap (Dijkstra),16.855,N/A (optimasi jarak),219,9900,Jalan Raya Cibarusah -> Jalan Pilar -> Jalan Karet 5 -> Jalan Karet Raya -> Jalan Karet 3 -> Jalan Ketapang ...,+2.87 km dari optimal
+OSM-R4,OpenStreetMap (Dijkstra),18.625,N/A (optimasi jarak),197,10140,Jalan Raya Cibarusah -> Jalan Sadar I -> Jalan Sadar II -> Jalan Anggrek 1 -> Jalan Anggrek 6 -> Jalan Al-Mukhlisin ...,+4.64 km dari optimal
+OSM-R5,OpenStreetMap (Dijkstra),21.699,N/A (optimasi jarak),241,10402,Jalan Dahliya Raya -> Jalan Cheri 2 -> Jalan Raya Cibarusah -> Jalan Al-Mukhlisin -> Jalan Raya Cibarusah -> Jalan Raya Industri ...,+7.71 km dari optimal
+OSRM-R1,OSRM (Pembanding),22.845,28.2,31,-,Jalan Raya Cibarusah -> Jalan Raya Industri -> Jalan Bekasi Raya -> Jalan Mohammad Husni Thamrin -> Jalan Raya Cibarusah -> Jalan Tol Jakarta–Cikampek ...,Optimasi waktu tempuh kendaraan (+8.86 km)
+OSRM-R2,OSRM (Pembanding),23.95,28.5,28,-,Jalan Raya Cibarusah -> Jalan Raya Industri -> Jalan Bekasi Raya -> Jalan Mohammad Husni Thamrin -> Jalan Raya Cibarusah -> Jalan Tol Jakarta–Cikampek ...,Optimasi waktu tempuh kendaraan (+9.96 km)

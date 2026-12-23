@@ -1,0 +1,6 @@
+Iterasi,Augmenting_Path,Bottleneck,Total_Aliran
+1,S -> A -> C -> T,7,7
+2,S -> B -> C -> T,1,8
+3,S -> B -> D -> T,7,15
+4,S -> A -> B -> D -> T,2,17
+5,S -> A -> B -> C -> D -> T,1,18

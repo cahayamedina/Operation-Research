@@ -1,0 +1,14 @@
+Ruas_Ditutup,Nama_Jalan,Panjang_Ruas_km,Status,Jarak_Baru_km,Selisih_km,Kenaikan_Persen,Rute_Baru
+R → P10,Tidak tersedia pada sumber,0.10426,Terhubung (Ada Rute Pengalihan),14.75213,0.7663,5.48,R → P9 → P11 → P14 → P16 → P17 → P25 → P26 → P28 → P29 → P30 → P31 → P32 → K
+P10 → P11,Tidak tersedia pada sumber,0.97702,Terhubung (Ada Rute Pengalihan),14.75213,0.7663,5.48,R → P9 → P11 → P14 → P16 → P17 → P25 → P26 → P28 → P29 → P30 → P31 → P32 → K
+P11 → P14,Tidak tersedia pada sumber,0.18355,Terhubung (Ada Rute Pengalihan),15.99527,2.00944,14.37,R → P10 → P5 → P6 → P12 → P13 → P16 → P17 → P25 → P26 → P28 → P29 → P30 → P31 → P32 → K
+P14 → P16,Tidak tersedia pada sumber,4.91651,Terhubung (Ada Rute Pengalihan),14.70172,0.71589,5.12,R → P10 → P11 → P14 → P19 → P20 → P21 → P23 → P24 → P27 → P28 → P29 → P30 → P31 → P32 → K
+P16 → P17,Tidak tersedia pada sumber,0.44571,Terhubung (Ada Rute Pengalihan),14.70172,0.71589,5.12,R → P10 → P11 → P14 → P19 → P20 → P21 → P23 → P24 → P27 → P28 → P29 → P30 → P31 → P32 → K
+P17 → P25,Jalan H Nibon -> Jalan Trembesi -> Jalan Kapuk Timur,4.59807,Terhubung (Ada Rute Pengalihan),14.70172,0.71589,5.12,R → P10 → P11 → P14 → P19 → P20 → P21 → P23 → P24 → P27 → P28 → P29 → P30 → P31 → P32 → K
+P25 → P26,Orange County Boulevard -> Jalan Deltamas Boulevard,0.48643,Terhubung (Ada Rute Pengalihan),14.70172,0.71589,5.12,R → P10 → P11 → P14 → P19 → P20 → P21 → P23 → P24 → P27 → P28 → P29 → P30 → P31 → P32 → K
+P26 → P28,Jalan Deltamas Boulevard,0.68491,Terhubung (Ada Rute Pengalihan),14.70172,0.71589,5.12,R → P10 → P11 → P14 → P19 → P20 → P21 → P23 → P24 → P27 → P28 → P29 → P30 → P31 → P32 → K
+P28 → P29,Jalan Deltamas Boulevard,0.02659,Terhubung (Ada Rute Pengalihan),15.06107,1.07524,7.69,R → P10 → P11 → P14 → P19 → P20 → P21 → P23 → P24 → P27 → P31 → P32 → K
+P29 → P30,Jalan Ganesha Boulevard,0.36384,Terhubung (Ada Rute Pengalihan),15.06107,1.07524,7.69,R → P10 → P11 → P14 → P19 → P20 → P21 → P23 → P24 → P27 → P31 → P32 → K
+P30 → P31,Jalan Ganesha Boulevard,1.16181,Terhubung (Ada Rute Pengalihan),14.64368,0.65785,4.7,R → P10 → P11 → P14 → P16 → P17 → P25 → P26 → P28 → P29 → P30 → P32 → K
+P31 → P32,Tidak tersedia pada sumber,0.01509,Terhubung (Ada Rute Pengalihan),14.64368,0.65785,4.7,R → P10 → P11 → P14 → P16 → P17 → P25 → P26 → P28 → P29 → P30 → P32 → K
+P32 → K,Tidak tersedia pada sumber,0.02204,PUTUS TOTAL (Tidak ada jalur),,,,-

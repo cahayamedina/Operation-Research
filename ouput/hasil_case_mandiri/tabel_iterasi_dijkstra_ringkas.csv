@@ -1,0 +1,36 @@
+Iterasi,Node_Dipilih,Jarak_Tetap_km,Node_Sebelumnya,Perubahan_Jarak,Keterangan
+0,-,-,-,Inisialisasi: d(R) = 0.000 km; semua node lain = ∞,Kondisi awal sebelum node mana pun ditetapkan
+1,R,0.0,-,"P10: ∞ → 0.10426 (via R, +0.10426); P9: ∞ → 0.13826 (via R, +0.13826)",Node asal ditetapkan
+2,P10,0.10426,R,"P11: ∞ → 1.08128 (via P10, +0.97702); P5: ∞ → 3.55899 (via P10, +3.45473); P8: ∞ → 0.63432 (via P10, +0.53006)",Jarak minimum sementara di luar himpunan tetap
+3,P9,0.13826,R,Tidak ada perubahan,"Jarak minimum sementara di luar himpunan tetap | Tidak ada jarak membaik (P11 (1.848 ≥ 1.081), P8 (0.787 ≥ 0.634))"
+4,P8,0.63432,P10,"P7: ∞ → 0.74366 (via P8, +0.10934)",Jarak minimum sementara di luar himpunan tetap
+5,P7,0.74366,P8,"P4: ∞ → 1.32083 (via P7, +0.57717)",Jarak minimum sementara di luar himpunan tetap
+6,P11,1.08128,P10,"P14: ∞ → 1.26483 (via P11, +0.18355)",Jarak minimum sementara di luar himpunan tetap
+7,P14,1.26483,P11,"P16: ∞ → 6.18134 (via P14, +4.91651); P19: ∞ → 7.94691 (via P14, +6.68208)",Jarak minimum sementara di luar himpunan tetap
+8,P4,1.32083,P7,"P3: ∞ → 1.46650 (via P4, +0.14567)",Jarak minimum sementara di luar himpunan tetap
+9,P3,1.4665,P4,"P1: ∞ → 2.87974 (via P3, +1.41324)",Jarak minimum sementara di luar himpunan tetap
+10,P1,2.87974,P3,"P2: ∞ → 3.04982 (via P1, +0.17008)",Jarak minimum sementara di luar himpunan tetap
+11,P2,3.04982,P1,"P15: ∞ → 11.27443 (via P2, +8.22461)",Jarak minimum sementara di luar himpunan tetap
+12,P5,3.55899,P10,"P6: ∞ → 3.75755 (via P5, +0.19856)",Jarak minimum sementara di luar himpunan tetap
+13,P6,3.75755,P5,"P12: ∞ → 5.37974 (via P6, +1.62219)",Jarak minimum sementara di luar himpunan tetap
+14,P12,5.37974,P6,"P13: ∞ → 5.50801 (via P12, +0.12827)",Jarak minimum sementara di luar himpunan tetap
+15,P13,5.50801,P12,"P15: 11.27443 → 8.47555 (via P13, +2.96754)",Jarak minimum sementara di luar himpunan tetap
+16,P16,6.18134,P14,"P17: ∞ → 6.62705 (via P16, +0.44571)",Jarak minimum sementara di luar himpunan tetap
+17,P17,6.62705,P16,"P25: ∞ → 11.22512 (via P17, +4.59807)",Jarak minimum sementara di luar himpunan tetap
+18,P19,7.94691,P14,"P20: ∞ → 8.69752 (via P19, +0.75061)",Jarak minimum sementara di luar himpunan tetap
+19,P15,8.47555,P13,"P18: ∞ → 10.22644 (via P15, +1.75089)",Jarak minimum sementara di luar himpunan tetap
+20,P20,8.69752,P19,"P21: ∞ → 8.89417 (via P20, +0.19665)",Jarak minimum sementara di luar himpunan tetap
+21,P21,8.89417,P20,"P23: ∞ → 9.73128 (via P21, +0.83711)",Jarak minimum sementara di luar himpunan tetap
+22,P23,9.73128,P21,"P24: ∞ → 9.78966 (via P23, +0.05838)",Jarak minimum sementara di luar himpunan tetap
+23,P24,9.78966,P23,"P27: ∞ → 12.18731 (via P24, +2.39765)",Jarak minimum sementara di luar himpunan tetap
+24,P18,10.22644,P15,"P22: ∞ → 12.73085 (via P18, +2.50441)",Jarak minimum sementara di luar himpunan tetap
+25,P25,11.22512,P17,"P26: ∞ → 11.71155 (via P25, +0.48643)",Jarak minimum sementara di luar himpunan tetap
+26,P26,11.71155,P25,"P28: ∞ → 12.39646 (via P26, +0.68491)",Jarak minimum sementara di luar himpunan tetap
+27,P27,12.18731,P24,"P31: ∞ → 15.02394 (via P27, +2.83663)",Jarak minimum sementara di luar himpunan tetap
+28,P28,12.39646,P26,"P29: ∞ → 12.42305 (via P28, +0.02659)",Jarak minimum sementara di luar himpunan tetap
+29,P29,12.42305,P28,"P30: ∞ → 12.78689 (via P29, +0.36384)",Jarak minimum sementara di luar himpunan tetap
+30,P22,12.73085,P18,Tidak ada perubahan,Jarak minimum sementara di luar himpunan tetap | Tidak ada tetangga baru untuk direlaksasi
+31,P30,12.78689,P29,"P31: 15.02394 → 13.94870 (via P30, +1.16181); P32: ∞ → 14.62164 (via P30, +1.83475)",Jarak minimum sementara di luar himpunan tetap
+32,P31,13.9487,P30,"P32: 14.62164 → 13.96379 (via P31, +0.01509)",Jarak minimum sementara di luar himpunan tetap
+33,P32,13.96379,P31,"K: ∞ → 13.98583 (via P32, +0.02204)",Jarak minimum sementara di luar himpunan tetap
+34,K,13.98583,P32,Tidak ada perubahan,Node tujuan (Kampus) tercapai & ditetapkan | Tidak ada tetangga baru untuk direlaksasi

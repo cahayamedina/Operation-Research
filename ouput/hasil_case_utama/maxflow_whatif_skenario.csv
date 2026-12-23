@@ -1,0 +1,5 @@
+Skenario,Perubahan,Aliran maks.,Tambahan,Potongan minimum,Kapasitas potongan
+Kondisi awal,-,18,0,"S–A, S–B",18
+C. S–A +1,S–A +1,19,1,"S–A, S–B",19
+A. S–A +5 (skenario utama),S–A +5,19,1,"A–C, B–C, B–D",19
+B. S–A +5 dan S–B +5,"S–A +5, S–B +5",19,1,"A–C, B–C, B–D",19
