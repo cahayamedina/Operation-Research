@@ -33,3 +33,8 @@ desktop.ini
 # Logs & cache
 *.log
 .pytest_cache/
+
+# Dokumen tugas & laporan lokal (tidak di-track di Git)
+Detail_Iterasi_Dijkstra_Rumah_Kampus.md
+Instruksi_Tugas_Operasi_Riset.md
+Laporan_Riset_Operasi.docx

@@ -1,8 +1,0 @@
-Rute,Ringkasan Jalan,Total Jarak (km),Estimasi Waktu,Selisih Jarak dari Terpendek,Sumber
-OSM-R1,Jalan H Nibon -> Jalan Trembesi -> Jalan Kapuk Timur -> Jalan Kenari -> Jalan Kenari Raya -> Jalan Kenari ...,13.986,Tidak tersedia (bobot jarak),0.000 km (Terpendek),OpenStreetMap (Dijkstra)
-OSM-R2,"Jalan Permata 1 -> Jalan Irian -> Jalan Deltamas Boulevard, Cikarang -> Jalan Deltamas Boulevard",15.827,Tidak tersedia (bobot jarak),+1.841 km (+13.2%),OpenStreetMap (Dijkstra)
-OSM-R3,Jalan Raya Cibarusah -> Jalan Pilar -> Jalan Karet 5 -> Jalan Karet Raya -> Jalan Karet 3 -> Jalan Ketapang ...,16.855,Tidak tersedia (bobot jarak),+2.869 km (+20.5%),OpenStreetMap (Dijkstra)
-OSM-R4,Jalan Raya Cibarusah -> Jalan Sadar I -> Jalan Sadar II -> Jalan Anggrek 1 -> Jalan Anggrek 6 -> Jalan Al-Mukhlisin ...,18.625,Tidak tersedia (bobot jarak),+4.639 km (+33.2%),OpenStreetMap (Dijkstra)
-OSM-R5,Jalan Dahliya Raya -> Jalan Cheri 2 -> Jalan Raya Cibarusah -> Jalan Al-Mukhlisin -> Jalan Raya Cibarusah -> Jalan Raya Industri ...,21.699,Tidak tersedia (bobot jarak),+7.713 km (+55.1%),OpenStreetMap (Dijkstra)
-OSRM-R1,Jalan Raya Cibarusah -> Jalan Raya Industri -> Jalan Bekasi Raya -> Jalan Mohammad Husni Thamrin -> Jalan Raya Cibarusah -> Jalan Tol Jakarta–Cikampek ...,22.845,28.2 menit,+8.859 km (+63.3%),OSRM (Pembanding)
-OSRM-R2,Jalan Raya Cibarusah -> Jalan Raya Industri -> Jalan Bekasi Raya -> Jalan Mohammad Husni Thamrin -> Jalan Raya Cibarusah -> Jalan Tol Jakarta–Cikampek ...,23.950,28.5 menit,+9.964 km (+71.2%),OSRM (Pembanding)

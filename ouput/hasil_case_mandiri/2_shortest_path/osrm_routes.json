@@ -13,61 +13,10 @@
           true
          ],
          "bearings": [
-          179
+          86
          ],
          "location": [
-          107.119864,
-          -6.392537
-         ]
-        }
-       ],
-       "driving_side": "right",
-       "geometry": {
-        "coordinates": [
-         [
-          107.119864,
-          -6.392537
-         ],
-         [
-          107.11987,
-          -6.392954
-         ]
-        ],
-        "type": "LineString"
-       },
-       "maneuver": {
-        "bearing_after": 179,
-        "bearing_before": 0,
-        "location": [
-         107.119864,
-         -6.392537
-        ],
-        "modifier": "left",
-        "type": "depart"
-       },
-       "name": "",
-       "mode": "driving",
-       "weight": 12.3,
-       "duration": 12.3,
-       "distance": 46.1
-      },
-      {
-       "intersections": [
-        {
-         "out": 1,
-         "in": 0,
-         "entry": [
-          false,
-          true,
-          true
-         ],
-         "bearings": [
-          0,
-          90,
-          270
-         ],
-         "location": [
-          107.11987,
+          107.119878,
           -6.392954
          ]
         },
@@ -94,7 +43,7 @@
        "geometry": {
         "coordinates": [
          [
-          107.11987,
+          107.119878,
           -6.392954
          ],
          [
@@ -145,20 +94,20 @@
         "type": "LineString"
        },
        "maneuver": {
-        "bearing_after": 84,
-        "bearing_before": 178,
+        "bearing_after": 86,
+        "bearing_before": 0,
         "location": [
-         107.11987,
+         107.119878,
          -6.392954
         ],
-        "modifier": "left",
-        "type": "turn"
+        "modifier": "right",
+        "type": "depart"
        },
        "name": "",
        "mode": "driving",
-       "weight": 25.9,
-       "duration": 25.9,
-       "distance": 134.7
+       "weight": 25.8,
+       "duration": 25.8,
+       "distance": 133.8
       },
       {
        "intersections": [
@@ -4592,24 +4541,6 @@
         },
         {
          "out": 0,
-         "in": 2,
-         "entry": [
-          true,
-          true,
-          false
-         ],
-         "bearings": [
-          45,
-          135,
-          225
-         ],
-         "location": [
-          107.134063,
-          -6.319339
-         ]
-        },
-        {
-         "out": 0,
          "in": 1,
          "entry": [
           true,
@@ -6499,21 +6430,17 @@
        "distance": 0
       }
      ],
-     "weight": 1689.6,
+     "weight": 1677.2,
      "summary": "Jalan Raya Cibarusah, Jalan Tol Jakarta–Cikampek",
-     "duration": 1689.6,
-     "distance": 22844.9
+     "duration": 1677.2,
+     "distance": 22797.9
     }
    ],
    "weight_name": "routability",
    "geometry": {
     "coordinates": [
      [
-      107.119864,
-      -6.392537
-     ],
-     [
-      107.11987,
+      107.119878,
       -6.392954
      ],
      [
@@ -9119,9 +9046,9 @@
     ],
     "type": "LineString"
    },
-   "weight": 1689.6,
-   "duration": 1689.6,
-   "distance": 22844.9
+   "weight": 1677.2,
+   "duration": 1677.2,
+   "distance": 22797.9
   },
   {
    "legs": [
@@ -9135,58 +9062,7 @@
           true
          ],
          "bearings": [
-          179
-         ],
-         "location": [
-          107.119864,
-          -6.392537
-         ]
-        }
-       ],
-       "driving_side": "right",
-       "geometry": {
-        "coordinates": [
-         [
-          107.119864,
-          -6.392537
-         ],
-         [
-          107.11987,
-          -6.392954
-         ]
-        ],
-        "type": "LineString"
-       },
-       "maneuver": {
-        "bearing_after": 179,
-        "bearing_before": 0,
-        "location": [
-         107.119864,
-         -6.392537
-        ],
-        "modifier": "left",
-        "type": "depart"
-       },
-       "name": "",
-       "mode": "driving",
-       "weight": 8.6,
-       "duration": 8.6,
-       "distance": 46.1
-      },
-      {
-       "intersections": [
-        {
-         "out": 2,
-         "in": 0,
-         "entry": [
-          false,
-          true,
-          true
-         ],
-         "bearings": [
-          0,
-          90,
-          270
+          263
          ],
          "location": [
           107.11987,
@@ -9477,19 +9353,19 @@
         "type": "LineString"
        },
        "maneuver": {
-        "bearing_after": 267,
-        "bearing_before": 178,
+        "bearing_after": 263,
+        "bearing_before": 0,
         "location": [
          107.11987,
          -6.392954
         ],
-        "modifier": "right",
-        "type": "turn"
+        "modifier": "left",
+        "type": "depart"
        },
        "name": "",
        "mode": "driving",
        "weight": 34.8,
-       "duration": 34.8,
+       "duration": 34.9,
        "distance": 206.1
       },
       {
@@ -14321,24 +14197,6 @@
         },
         {
          "out": 0,
-         "in": 2,
-         "entry": [
-          true,
-          true,
-          false
-         ],
-         "bearings": [
-          45,
-          135,
-          225
-         ],
-         "location": [
-          107.134063,
-          -6.319339
-         ]
-        },
-        {
-         "out": 0,
          "in": 1,
          "entry": [
           true,
@@ -16228,19 +16086,15 @@
        "distance": 0
       }
      ],
-     "weight": 1708.4,
+     "weight": 1699.9,
      "summary": "Jalan Raya Cibarusah, Jalan Tol Jakarta–Cikampek",
-     "duration": 1708.4,
-     "distance": 23949.8
+     "duration": 1699.9,
+     "distance": 23904.6
     }
    ],
    "weight_name": "routability",
    "geometry": {
     "coordinates": [
-     [
-      107.119864,
-      -6.392537
-     ],
      [
       107.11987,
       -6.392954
@@ -19252,23 +19106,23 @@
     ],
     "type": "LineString"
    },
-   "weight": 1708.4,
-   "duration": 1708.4,
-   "distance": 23949.8
+   "weight": 1699.9,
+   "duration": 1699.9,
+   "distance": 23904.6
   }
  ],
  "waypoints": [
   {
-   "hint": "80-mg_ZPpoNCAAAAVgAAAAAAAAAAAAAA13o4QqJybkIAAAAAAAAAAEIAAABWAAAAAAAAAAAAAADKQwAA-IRiBid1nv89hWIGKHWe_wAAfxYAAAAA",
+   "hint": "UVamg1VWpoMBAAAAEQAAAAAAAAAaAAAA-ZRiPxjQPUEAAAAAGv-PQQEAAAARAAAAAAAAABoAAADaQwAABoViBoZznv8KhWIGQ3Oe_wAAbwUAAAAA",
    "location": [
-    107.119864,
-    -6.392537
+    107.119878,
+    -6.392954
    ],
    "name": "",
-   "distance": 7.634664839
+   "distance": 7.422597922
   },
   {
-   "hint": "x55ZhMueWYQVAAAANgAAAAAAAAClAAAALRgRQZjHskEAAAAACISJQhUAAAA2AAAAAAAAAKUAAADKQwAAlbdjBq0Kn__Xt2MGngqf_wAADwwAAAAA",
+   "hint": "hKRZhIikWYQVAAAANgAAAAAAAAClAAAALRgRQZjHskEAAAAACISJQhUAAAA2AAAAAAAAAKUAAADaQwAAlbdjBq0Kn__Xt2MGngqf_wAADwwAAAAA",
    "location": [
     107.198357,
     -6.354259

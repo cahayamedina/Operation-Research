@@ -1,0 +1,52 @@
+ID_Segmen,Dari,Ke,Bobot_km,Jalan_Utama,Rute_Terkait
+S01,L,P10,0.13502,Tidak tersedia pada sumber,"OSM-R1, OSM-R3, OSM-R5"
+S02,P10,P11,0.97702,Tidak tersedia pada sumber,OSM-R1
+S03,P11,P14,0.18355,Tidak tersedia pada sumber,"OSM-R1, OSM-R2"
+S04,P14,P16,4.91651,Tidak tersedia pada sumber,OSM-R1
+S05,P16,P17,0.44571,Tidak tersedia pada sumber,"OSM-R1, OSM-R4"
+S06,P17,P25,4.59807,Jalan H Nibon -> Jalan Trembesi -> Jalan Kapuk Timur,OSM-R1
+S07,P25,P26,0.48643,Orange County Boulevard -> Jalan Deltamas Boulevard,"OSM-R1, OSM-R3"
+S08,P26,P28,0.68491,Jalan Deltamas Boulevard,"OSM-R1, OSM-R3, OSM-R5"
+S09,P28,P29,0.02659,Jalan Deltamas Boulevard,"OSM-R1, OSM-R3, OSM-R4, OSM-R5"
+S10,P29,P30,0.36384,Jalan Ganesha Boulevard,"OSM-R1, OSM-R3, OSM-R5"
+S11,P30,P31,1.16181,Jalan Ganesha Boulevard,"OSM-R1, OSM-R4"
+S12,P31,P32,0.01509,Tidak tersedia pada sumber,"OSM-R1, OSM-R2, OSM-R4"
+S13,P32,K,0.02204,Tidak tersedia pada sumber,"OSM-R1, OSM-R2, OSM-R3, OSM-R4, OSM-R5"
+S14,L,P9,0.1075,Tidak tersedia pada sumber,"OSM-R2, OSM-R4"
+S15,P9,P11,1.70932,Jalan Permata 1 -> Jalan Irian,OSM-R2
+S16,P14,P19,6.68208,Tidak tersedia pada sumber,OSM-R2
+S17,P19,P20,0.75061,Tidak tersedia pada sumber,"OSM-R2, OSM-R4"
+S18,P20,P21,0.19665,Tidak tersedia pada sumber,OSM-R2
+S19,P21,P23,0.83711,Tidak tersedia pada sumber,"OSM-R2, OSM-R4"
+S20,P23,P24,0.05838,Tidak tersedia pada sumber,OSM-R2
+S21,P24,P27,2.39765,"Jalan Deltamas Boulevard, Cikarang","OSM-R2, OSM-R4"
+S22,P27,P31,2.83663,Jalan Deltamas Boulevard,OSM-R2
+S23,P10,P5,3.45473,Jalan Raya Cibarusah,OSM-R3
+S24,P5,P6,0.19856,Jalan Raya Cibarusah,"OSM-R3, OSM-R4"
+S25,P6,P12,1.62219,Jalan Raya Cibarusah,OSM-R3
+S26,P12,P13,0.12827,Tidak tersedia pada sumber,"OSM-R3, OSM-R4"
+S27,P13,P15,2.96754,Jalan Pilar -> Jalan Karet 5 -> Jalan Karet Raya,OSM-R3
+S28,P15,P18,1.75089,Jalan Karet 3 -> Jalan Ketapang -> Jalan Gunung Tangkuban Perahu,"OSM-R3, OSM-R5"
+S29,P18,P22,2.50441,Jalan Majapahit -> Jalan Mataram -> Orange County Boulevard,OSM-R3
+S30,P22,P25,0.70578,Orange County Boulevard,OSM-R3
+S31,P30,P32,1.83475,Tidak tersedia pada sumber,"OSM-R3, OSM-R5"
+S32,P9,P8,0.61652,Tidak tersedia pada sumber,OSM-R4
+S33,P8,P7,0.13186,Tidak tersedia pada sumber,"OSM-R4, OSM-R5"
+S34,P7,P4,0.57717,Tidak tersedia pada sumber,OSM-R4
+S35,P4,P3,0.14567,Tidak tersedia pada sumber,"OSM-R4, OSM-R5"
+S36,P3,P1,1.41324,Jalan Raya Cibarusah,OSM-R4
+S37,P1,P2,0.17008,Tidak tersedia pada sumber,"OSM-R4, OSM-R5"
+S38,P2,P5,1.15376,Jalan Sadar I -> Jalan Sadar II -> Jalan Anggrek 1,OSM-R4
+S39,P6,P12,1.84417,Tidak tersedia pada sumber,OSM-R4
+S40,P13,P16,2.68277,Tidak tersedia pada sumber,OSM-R4
+S41,P17,P19,1.66695,Tidak tersedia pada sumber,OSM-R4
+S42,P20,P21,0.28042,Tidak tersedia pada sumber,OSM-R4
+S43,P23,P24,0.08969,Tidak tersedia pada sumber,OSM-R4
+S44,P27,P28,0.92504,"Jalan Deltamas Boulevard, Cikarang",OSM-R4
+S45,P29,P30,0.94854,"Jalan Deltamas Boulevard, Cikarang -> Jalan Deltamas Boulevard",OSM-R4
+S46,P10,P8,0.50754,Tidak tersedia pada sumber,OSM-R5
+S47,P7,P4,0.60326,Tidak tersedia pada sumber,OSM-R5
+S48,P3,P1,1.60024,Jalan Dahliya Raya -> Jalan Cheri 2 -> Jalan Raya Cibarusah,OSM-R5
+S49,P2,P15,8.22461,Jalan Al-Mukhlisin -> Jalan Raya Cibarusah -> Jalan Raya Industri,OSM-R5
+S50,P18,P22,3.70163,Jalan Sriwijaya -> Jalan Jenderal Sudirman,OSM-R5
+S51,P22,P26,1.67455,Jalan Raya Tegal Danas,OSM-R5

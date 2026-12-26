@@ -1,0 +1,908 @@
+ID Rute,Urutan,ID Edge,Node Awal,Node Akhir,Nama Jalan,Panjang (km),Arah
+OSM-R1,1,E03018,4701919045,4701919047,Tidak tersedia pada sumber,0.03076,Dua arah
+OSM-R1,2,E03020,4701919047,4701917974,Tidak tersedia pada sumber,0.08666,Dua arah
+OSM-R1,3,E01331,4701917974,4701919049,Tidak tersedia pada sumber,0.0176,Dua arah
+OSM-R1,4,E18827,4701919049,6552246350,Tidak tersedia pada sumber,0.02492,Dua arah
+OSM-R1,5,E18825,6552246350,4701917967,Tidak tersedia pada sumber,0.01804,Dua arah
+OSM-R1,6,E01330,4701917967,4701917964,Tidak tersedia pada sumber,0.14491,Dua arah
+OSM-R1,7,E12856,4701917964,5461431012,Tidak tersedia pada sumber,0.12003,Dua arah
+OSM-R1,8,E12854,5461431012,6705177555,Tidak tersedia pada sumber,0.03356,Dua arah
+OSM-R1,9,E12852,6705177555,4929084843,Tidak tersedia pada sumber,0.01781,Dua arah
+OSM-R1,10,E12850,4929084843,4929084841,Tidak tersedia pada sumber,0.07123,Dua arah
+OSM-R1,11,E12848,4929084841,4929084839,Tidak tersedia pada sumber,0.02979,Dua arah
+OSM-R1,12,E12846,4929084839,4929084831,Tidak tersedia pada sumber,0.1759,Dua arah
+OSM-R1,13,E12844,4929084831,4929084828,Tidak tersedia pada sumber,0.05621,Dua arah
+OSM-R1,14,E12842,4929084828,4929084814,Tidak tersedia pada sumber,0.28462,Dua arah
+OSM-R1,15,E12840,4929084814,4929084811,Tidak tersedia pada sumber,0.18355,Dua arah
+OSM-R1,16,E11545,4929084811,5665656683,Tidak tersedia pada sumber,0.2457,Dua arah
+OSM-R1,17,E11547,5665656683,5461433071,Tidak tersedia pada sumber,0.30082,Dua arah
+OSM-R1,18,E11549,5461433071,5461431066,Tidak tersedia pada sumber,0.23713,Dua arah
+OSM-R1,19,E11551,5461431066,6552167977,Tidak tersedia pada sumber,0.02619,Dua arah
+OSM-R1,20,E11553,6552167977,5461432495,Tidak tersedia pada sumber,0.11003,Dua arah
+OSM-R1,21,E16555,5461432495,5038491260,Tidak tersedia pada sumber,0.34581,Dua arah
+OSM-R1,22,E12883,5038491260,5038491259,Tidak tersedia pada sumber,0.05274,Dua arah
+OSM-R1,23,E12885,5038491259,5038491252,Tidak tersedia pada sumber,0.11509,Dua arah
+OSM-R1,24,E12887,5038491252,5038491248,Tidak tersedia pada sumber,0.11354,Dua arah
+OSM-R1,25,E12889,5038491248,5038491245,Tidak tersedia pada sumber,0.0472,Dua arah
+OSM-R1,26,E12891,5038491245,5388473602,Tidak tersedia pada sumber,0.09854,Dua arah
+OSM-R1,27,E12893,5388473602,5668539632,Tidak tersedia pada sumber,0.08333,Dua arah
+OSM-R1,28,E12895,5668539632,5038491241,Tidak tersedia pada sumber,0.05357,Dua arah
+OSM-R1,29,E12897,5038491241,5665656627,Tidak tersedia pada sumber,0.03573,Dua arah
+OSM-R1,30,E12899,5665656627,6583172231,Tidak tersedia pada sumber,0.04448,Dua arah
+OSM-R1,31,E12901,6583172231,5461431315,Tidak tersedia pada sumber,0.22347,Dua arah
+OSM-R1,32,E12903,5461431315,4929084497,Tidak tersedia pada sumber,0.07504,Dua arah
+OSM-R1,33,E12905,4929084497,5038489784,Tidak tersedia pada sumber,0.07169,Dua arah
+OSM-R1,34,E12907,5038489784,5461431440,Tidak tersedia pada sumber,0.00637,Dua arah
+OSM-R1,35,E12909,5461431440,5038491223,Tidak tersedia pada sumber,0.06909,Dua arah
+OSM-R1,36,E12911,5038491223,5038491222,Tidak tersedia pada sumber,0.14485,Dua arah
+OSM-R1,37,E12913,5038491222,5038489819,Tidak tersedia pada sumber,0.13702,Dua arah
+OSM-R1,38,E12915,5038489819,5038489813,Tidak tersedia pada sumber,0.14425,Dua arah
+OSM-R1,39,E12917,5038489813,7244092702,Tidak tersedia pada sumber,0.023,Dua arah
+OSM-R1,40,E12919,7244092702,5038519368,Tidak tersedia pada sumber,0.05419,Dua arah
+OSM-R1,41,E12921,5038519368,5242407260,Tidak tersedia pada sumber,0.20458,Dua arah
+OSM-R1,42,E08561,5242407260,6583172237,Tidak tersedia pada sumber,0.10654,Dua arah
+OSM-R1,43,E08563,6583172237,5668532869,Tidak tersedia pada sumber,0.10813,Dua arah
+OSM-R1,44,E08565,5668532869,5461431136,Tidak tersedia pada sumber,0.13689,Dua arah
+OSM-R1,45,E08567,5461431136,6552168135,Tidak tersedia pada sumber,0.157,Dua arah
+OSM-R1,46,E10069,6552168135,5455595008,Tidak tersedia pada sumber,0.00415,Dua arah
+OSM-R1,47,E16110,5455595008,6703021745,Tidak tersedia pada sumber,0.18492,Dua arah
+OSM-R1,48,E08575,6703021745,5507698122,Tidak tersedia pada sumber,0.14263,Dua arah
+OSM-R1,49,E08577,5507698122,5242407230,Tidak tersedia pada sumber,0.05393,Dua arah
+OSM-R1,50,E08579,5242407230,5507698142,Tidak tersedia pada sumber,0.09445,Dua arah
+OSM-R1,51,E08581,5507698142,5242407226,Tidak tersedia pada sumber,0.01121,Dua arah
+OSM-R1,52,E08583,5242407226,5507698146,Tidak tersedia pada sumber,0.07038,Dua arah
+OSM-R1,53,E08585,5507698146,5507698140,Tidak tersedia pada sumber,0.00692,Dua arah
+OSM-R1,54,E08587,5507698140,5507698153,Tidak tersedia pada sumber,0.07912,Dua arah
+OSM-R1,55,E08589,5507698153,5507698155,Tidak tersedia pada sumber,0.05029,Dua arah
+OSM-R1,56,E08591,5507698155,5242407221,Tidak tersedia pada sumber,0.05365,Dua arah
+OSM-R1,57,E08593,5242407221,5242407219,Tidak tersedia pada sumber,0.07284,Dua arah
+OSM-R1,58,E08595,5242407219,5474977377,Tidak tersedia pada sumber,0.09631,Dua arah
+OSM-R1,59,E08597,5474977377,5242427664,Tidak tersedia pada sumber,0.26272,Dua arah
+OSM-R1,60,E08599,5242427664,5242407211,Tidak tersedia pada sumber,0.03718,Dua arah
+OSM-R1,61,E08601,5242407211,5474977414,Tidak tersedia pada sumber,0.03453,Dua arah
+OSM-R1,62,E08603,5474977414,5474977525,Tidak tersedia pada sumber,0.06387,Dua arah
+OSM-R1,63,E08605,5474977525,5655109356,Tidak tersedia pada sumber,0.0254,Dua arah
+OSM-R1,64,E12581,5655109356,5507699108,Tidak tersedia pada sumber,0.06145,Dua arah
+OSM-R1,65,E12579,5507699108,5507698235,Tidak tersedia pada sumber,0.01858,Dua arah
+OSM-R1,66,E12577,5507698235,5507698241,Tidak tersedia pada sumber,0.08523,Dua arah
+OSM-R1,67,E12575,5507698241,5507698239,Tidak tersedia pada sumber,0.02581,Dua arah
+OSM-R1,68,E12573,5507698239,5474976576,Tidak tersedia pada sumber,0.02265,Dua arah
+OSM-R1,69,E14048,5474976576,5242406392,Tidak tersedia pada sumber,0.03218,Dua arah
+OSM-R1,70,E14050,5242406392,5242406390,Tidak tersedia pada sumber,0.08169,Dua arah
+OSM-R1,71,E14052,5242406390,5242406388,Tidak tersedia pada sumber,0.11812,Dua arah
+OSM-R1,72,E21137,5242406388,5242406384,Jalan H Nibon,0.21657,Dua arah
+OSM-R1,73,E21139,5242406384,5507698259,Jalan H Nibon,0.19406,Dua arah
+OSM-R1,74,E14170,5507698259,5507699068,Jalan H Nibon,0.72394,Dua arah
+OSM-R1,75,E20610,5507699068,6595941027,Tidak tersedia pada sumber,0.13692,Dua arah
+OSM-R1,76,E20606,6595941027,6595941028,Tidak tersedia pada sumber,0.01674,Dua arah
+OSM-R1,77,E14164,6595941028,5507698917,Jalan Trembesi,0.04725,Dua arah
+OSM-R1,78,E14166,5507698917,5507699038,Jalan Trembesi,0.25683,Dua arah
+OSM-R1,79,E14155,5507699038,5507699036,Jalan Kapuk Timur,0.28902,Dua arah
+OSM-R1,80,E01112,5507699036,1333273207,Jalan Kenari,0.02027,Dua arah
+OSM-R1,81,E08009,1333273207,4352646078,Jalan Kenari,0.04787,Dua arah
+OSM-R1,82,E14318,4352646078,5507698018,Jalan Kenari,0.01808,Dua arah
+OSM-R1,83,E14316,5507698018,4352646082,Jalan Kenari,0.27139,Dua arah
+OSM-R1,84,E14314,4352646082,5509956420,Jalan Kenari,0.39254,Dua arah
+OSM-R1,85,E14312,5509956420,4352646085,Jalan Kenari,0.04253,Dua arah
+OSM-R1,86,E14310,4352646085,5509955264,Jalan Kenari,0.04758,Dua arah
+OSM-R1,87,E14308,5509955264,4352646087,Jalan Kenari,0.16734,Dua arah
+OSM-R1,88,E14234,4352646087,4352646075,Jalan Kenari,0.04182,Dua arah
+OSM-R1,89,E00535,4352646075,4352645989,Jalan Kenari Raya,0.24458,Dua arah
+OSM-R1,90,E00533,4352645989,4881070372,Jalan Kenari Raya,1.33253,Dua arah
+OSM-R1,91,E18885,4881070372,6568322592,Jalan Kenari Raya,0.04966,Satu arah (u -> v)
+OSM-R1,92,E18886,6568322592,4373288149,Jalan Kenari Raya,0.02697,Satu arah (u -> v)
+OSM-R1,93,E25127,4373288149,4352645169,Jalan Kenari,0.01358,Satu arah (u -> v)
+OSM-R1,94,E23292,4352645169,6568322590,Orange County Boulevard,0.0099,Satu arah (u -> v)
+OSM-R1,95,E23293,6568322590,4873553304,Orange County Boulevard,0.41438,Satu arah (u -> v)
+OSM-R1,96,E25128,4873553304,4644076309,Orange County Boulevard,0.01193,Satu arah (u -> v)
+OSM-R1,97,E23253,4644076309,7247047715,Jalan Deltamas Boulevard,0.05022,Satu arah (u -> v)
+OSM-R1,98,E07192,7247047715,1782518105,Jalan Deltamas Boulevard,0.41586,Satu arah (u -> v)
+OSM-R1,99,E25974,1782518105,1782518140,Jalan Deltamas Boulevard,0.26905,Satu arah (u -> v)
+OSM-R1,100,E16075,1782518140,1782518142,Jalan Deltamas Boulevard,0.02659,Satu arah (u -> v)
+OSM-R1,101,E24055,1782518142,5521645068,Jalan Ganesha Boulevard,0.36384,Satu arah (u -> v)
+OSM-R1,102,E24056,5521645068,5521645066,Jalan Ganesha Boulevard,0.0178,Satu arah (u -> v)
+OSM-R1,103,E24057,5521645066,1782518158,Jalan Ganesha Boulevard,0.11653,Satu arah (u -> v)
+OSM-R1,104,E00431,1782518158,5521644992,Tidak tersedia pada sumber,0.33014,Satu arah (u -> v)
+OSM-R1,105,E00432,5521644992,5521644952,Tidak tersedia pada sumber,0.05974,Satu arah (u -> v)
+OSM-R1,106,E00433,5521644952,5521645080,Tidak tersedia pada sumber,0.14009,Satu arah (u -> v)
+OSM-R1,107,E00434,5521645080,6304974433,Tidak tersedia pada sumber,0.49751,Satu arah (u -> v)
+OSM-R1,108,E00435,6304974433,1782518173,Tidak tersedia pada sumber,0.01509,Satu arah (u -> v)
+OSM-R1,109,E21057,1782518173,5510073621,Tidak tersedia pada sumber,0.02204,Satu arah (u -> v)
+OSM-R2,1,E03017,4701919045,5665540667,Tidak tersedia pada sumber,0.01108,Dua arah
+OSM-R2,2,E03015,5665540667,4701919043,Tidak tersedia pada sumber,0.01596,Dua arah
+OSM-R2,3,E03013,4701919043,4701919041,Tidak tersedia pada sumber,0.0267,Dua arah
+OSM-R2,4,E03011,4701919041,4701918887,Tidak tersedia pada sumber,0.0159,Dua arah
+OSM-R2,5,E03009,4701918887,4701919039,Tidak tersedia pada sumber,0.01201,Dua arah
+OSM-R2,6,E03007,4701919039,4701918888,Tidak tersedia pada sumber,0.01535,Dua arah
+OSM-R2,7,E03005,4701918888,4701919037,Tidak tersedia pada sumber,0.0105,Dua arah
+OSM-R2,8,E03003,4701919037,4701918892,Tidak tersedia pada sumber,0.01665,Dua arah
+OSM-R2,9,E03001,4701918892,4701919052,Tidak tersedia pada sumber,0.01024,Dua arah
+OSM-R2,10,E02999,4701919052,4701918895,Tidak tersedia pada sumber,0.01627,Dua arah
+OSM-R2,11,E02997,4701918895,4701919051,Tidak tersedia pada sumber,0.01076,Dua arah
+OSM-R2,12,E02995,4701919051,4701918894,Tidak tersedia pada sumber,0.01708,Dua arah
+OSM-R2,13,E02569,4701918894,4701918893,Jalan Permata 1,0.14654,Dua arah
+OSM-R2,14,E02585,4701918893,4701918901,Tidak tersedia pada sumber,0.02489,Dua arah
+OSM-R2,15,E02604,4701918901,4701918905,Tidak tersedia pada sumber,0.02145,Dua arah
+OSM-R2,16,E02599,4701918905,4701918906,Tidak tersedia pada sumber,0.02607,Dua arah
+OSM-R2,17,E02597,4701918906,4701918907,Tidak tersedia pada sumber,0.03298,Dua arah
+OSM-R2,18,E18129,4701918907,4701919212,Tidak tersedia pada sumber,0.19206,Dua arah
+OSM-R2,19,E18132,4701919212,6538611941,Tidak tersedia pada sumber,0.00956,Dua arah
+OSM-R2,20,E02684,6538611941,4701918959,Tidak tersedia pada sumber,0.01485,Dua arah
+OSM-R2,21,E22792,4701918959,4701918946,Tidak tersedia pada sumber,0.10389,Dua arah
+OSM-R2,22,E02697,4701918946,4701918941,Tidak tersedia pada sumber,0.02841,Dua arah
+OSM-R2,23,E02695,4701918941,4701918939,Tidak tersedia pada sumber,0.02762,Dua arah
+OSM-R2,24,E02693,4701918939,4701918945,Tidak tersedia pada sumber,0.02725,Dua arah
+OSM-R2,25,E02733,4701918945,5042124247,Tidak tersedia pada sumber,0.02177,Dua arah
+OSM-R2,26,E08151,5042124247,5042124243,Tidak tersedia pada sumber,0.06139,Dua arah
+OSM-R2,27,E08135,5042124243,5042124232,Jalan Irian,0.0268,Dua arah
+OSM-R2,28,E08137,5042124232,5042124240,Jalan Irian,0.03289,Dua arah
+OSM-R2,29,E16020,5042124240,5042124239,Jalan Irian,0.0784,Dua arah
+OSM-R2,30,E08129,5042124239,6305646369,Tidak tersedia pada sumber,0.00722,Dua arah
+OSM-R2,31,E21131,6305646369,6305646367,Tidak tersedia pada sumber,0.01921,Dua arah
+OSM-R2,32,E21129,6305646367,6541784411,Tidak tersedia pada sumber,0.1883,Dua arah
+OSM-R2,33,E19318,6541784411,6541784421,Tidak tersedia pada sumber,0.029,Dua arah
+OSM-R2,34,E12028,6541784421,5665655214,Tidak tersedia pada sumber,0.03607,Dua arah
+OSM-R2,35,E12020,5665655214,4929084814,Tidak tersedia pada sumber,0.4817,Dua arah
+OSM-R2,36,E12840,4929084814,4929084811,Tidak tersedia pada sumber,0.18355,Dua arah
+OSM-R2,37,E12838,4929084811,4929084808,Tidak tersedia pada sumber,0.04655,Dua arah
+OSM-R2,38,E12836,4929084808,5665656688,Tidak tersedia pada sumber,0.14245,Dua arah
+OSM-R2,39,E12834,5665656688,5038491431,Tidak tersedia pada sumber,0.1298,Dua arah
+OSM-R2,40,E12832,5038491431,5038491425,Tidak tersedia pada sumber,0.2637,Dua arah
+OSM-R2,41,E12830,5038491425,8523406347,Tidak tersedia pada sumber,0.10787,Dua arah
+OSM-R2,42,E12828,8523406347,5466293034,Tidak tersedia pada sumber,0.18138,Dua arah
+OSM-R2,43,E12858,5466293034,4929084663,Tidak tersedia pada sumber,0.01086,Dua arah
+OSM-R2,44,E10887,4929084663,4929084659,Tidak tersedia pada sumber,0.19615,Dua arah
+OSM-R2,45,E10885,4929084659,5665540658,Tidak tersedia pada sumber,0.09823,Dua arah
+OSM-R2,46,E10883,5665540658,4929084654,Tidak tersedia pada sumber,0.073,Dua arah
+OSM-R2,47,E10881,4929084654,4929084653,Tidak tersedia pada sumber,0.01696,Dua arah
+OSM-R2,48,E10879,4929084653,4929084651,Tidak tersedia pada sumber,0.15518,Dua arah
+OSM-R2,49,E10877,4929084651,5461432452,Tidak tersedia pada sumber,0.09785,Dua arah
+OSM-R2,50,E10875,5461432452,5038491310,Tidak tersedia pada sumber,0.03929,Dua arah
+OSM-R2,51,E10873,5038491310,4929084639,Tidak tersedia pada sumber,0.33456,Dua arah
+OSM-R2,52,E10871,4929084639,5242407369,Tidak tersedia pada sumber,0.22222,Dua arah
+OSM-R2,53,E10869,5242407369,5242407366,Tidak tersedia pada sumber,0.11851,Dua arah
+OSM-R2,54,E10867,5242407366,5474977553,Tidak tersedia pada sumber,0.17464,Dua arah
+OSM-R2,55,E10865,5474977553,5242407362,Tidak tersedia pada sumber,0.05207,Dua arah
+OSM-R2,56,E10863,5242407362,5474976601,Tidak tersedia pada sumber,0.12634,Dua arah
+OSM-R2,57,E10861,5474976601,5242407356,Tidak tersedia pada sumber,0.12854,Dua arah
+OSM-R2,58,E10859,5242407356,5242407353,Tidak tersedia pada sumber,0.08692,Dua arah
+OSM-R2,59,E19116,5242407353,6307492797,Tidak tersedia pada sumber,0.28544,Dua arah
+OSM-R2,60,E10853,6307492797,5242407344,Tidak tersedia pada sumber,0.01718,Dua arah
+OSM-R2,61,E10851,5242407344,5242407337,Tidak tersedia pada sumber,0.33349,Dua arah
+OSM-R2,62,E10849,5242407337,6536929162,Tidak tersedia pada sumber,0.03798,Dua arah
+OSM-R2,63,E10847,6536929162,6536929158,Tidak tersedia pada sumber,0.00407,Dua arah
+OSM-R2,64,E10845,6536929158,4913005483,Tidak tersedia pada sumber,0.55712,Dua arah
+OSM-R2,65,E10843,4913005483,6536929130,Tidak tersedia pada sumber,0.36032,Dua arah
+OSM-R2,66,E22776,6536929130,5507698060,Tidak tersedia pada sumber,2.08329,Dua arah
+OSM-R2,67,E14030,5507698060,5507698064,Tidak tersedia pada sumber,0.09832,Dua arah
+OSM-R2,68,E14032,5507698064,5507698066,Tidak tersedia pada sumber,0.02211,Dua arah
+OSM-R2,69,E14034,5507698066,5507698062,Tidak tersedia pada sumber,0.02934,Dua arah
+OSM-R2,70,E14036,5507698062,5507698067,Tidak tersedia pada sumber,0.05035,Dua arah
+OSM-R2,71,E08546,5507698067,6705193146,Tidak tersedia pada sumber,0.19866,Dua arah
+OSM-R2,72,E08544,6705193146,5242407175,Tidak tersedia pada sumber,0.03268,Dua arah
+OSM-R2,73,E08542,5242407175,5474977350,Tidak tersedia pada sumber,0.18808,Dua arah
+OSM-R2,74,E08540,5474977350,5242407210,Tidak tersedia pada sumber,0.19997,Dua arah
+OSM-R2,75,E08538,5242407210,5242407178,Tidak tersedia pada sumber,0.10017,Dua arah
+OSM-R2,76,E08536,5242407178,5242407179,Tidak tersedia pada sumber,0.02324,Dua arah
+OSM-R2,77,E08534,5242407179,5509955917,Tidak tersedia pada sumber,0.00781,Dua arah
+OSM-R2,78,E08532,5509955917,5509955815,Tidak tersedia pada sumber,0.01791,Dua arah
+OSM-R2,79,E08530,5509955815,5242407184,Tidak tersedia pada sumber,0.06688,Dua arah
+OSM-R2,80,E23408,5242407184,5242407198,Tidak tersedia pada sumber,0.11186,Dua arah
+OSM-R2,81,E23406,5242407198,5242407197,Tidak tersedia pada sumber,0.01891,Dua arah
+OSM-R2,82,E23404,5242407197,5474977608,Tidak tersedia pada sumber,0.11056,Dua arah
+OSM-R2,83,E23402,5474977608,5242407194,Tidak tersedia pada sumber,0.02473,Dua arah
+OSM-R2,84,E23400,5242407194,6518214720,Tidak tersedia pada sumber,0.14274,Dua arah
+OSM-R2,85,E23398,6518214720,5474977609,Tidak tersedia pada sumber,0.04501,Dua arah
+OSM-R2,86,E23396,5474977609,5509956469,Tidak tersedia pada sumber,0.01791,Dua arah
+OSM-R2,87,E23394,5509956469,5509956544,Tidak tersedia pada sumber,0.00659,Dua arah
+OSM-R2,88,E23392,5509956544,5509955989,Tidak tersedia pada sumber,0.06585,Dua arah
+OSM-R2,89,E23390,5509955989,5242407191,Tidak tersedia pada sumber,0.07094,Dua arah
+OSM-R2,90,E23388,5242407191,12850056370,Tidak tersedia pada sumber,0.05221,Dua arah
+OSM-R2,91,E23386,12850056370,5509955526,Tidak tersedia pada sumber,0.02679,Dua arah
+OSM-R2,92,E23384,5509955526,5242407190,Tidak tersedia pada sumber,0.05501,Dua arah
+OSM-R2,93,E23382,5242407190,5509955760,Tidak tersedia pada sumber,0.01191,Dua arah
+OSM-R2,94,E23380,5509955760,6518214770,Tidak tersedia pada sumber,0.18363,Dua arah
+OSM-R2,95,E23378,6518214770,6518214769,Tidak tersedia pada sumber,0.00432,Dua arah
+OSM-R2,96,E23376,6518214769,5509956412,Tidak tersedia pada sumber,0.01399,Dua arah
+OSM-R2,97,E23374,5509956412,5509956374,Tidak tersedia pada sumber,0.02355,Dua arah
+OSM-R2,98,E23372,5509956374,5509956515,Tidak tersedia pada sumber,0.02084,Dua arah
+OSM-R2,99,E23370,5509956515,5474977775,Tidak tersedia pada sumber,0.00853,Dua arah
+OSM-R2,100,E23368,5474977775,5509955886,Tidak tersedia pada sumber,0.05185,Dua arah
+OSM-R2,101,E23366,5509955886,5509955462,Tidak tersedia pada sumber,0.00574,Dua arah
+OSM-R2,102,E23364,5509955462,5509956254,Tidak tersedia pada sumber,0.02885,Dua arah
+OSM-R2,103,E23362,5509956254,5509956340,Tidak tersedia pada sumber,0.1499,Dua arah
+OSM-R2,104,E23360,5509956340,5509955414,Tidak tersedia pada sumber,0.05801,Dua arah
+OSM-R2,105,E23358,5509955414,1782518259,Tidak tersedia pada sumber,0.02947,Dua arah
+OSM-R2,106,E08059,1782518259,1782521845,"Jalan Deltamas Boulevard, Cikarang",0.20115,Satu arah (u -> v)
+OSM-R2,107,E08060,1782521845,1782518226,"Jalan Deltamas Boulevard, Cikarang",0.40207,Satu arah (u -> v)
+OSM-R2,108,E08061,1782518226,5039392543,"Jalan Deltamas Boulevard, Cikarang",0.93414,Satu arah (u -> v)
+OSM-R2,109,E08062,5039392543,1782518197,"Jalan Deltamas Boulevard, Cikarang",0.01246,Satu arah (u -> v)
+OSM-R2,110,E08063,1782518197,4881070411,"Jalan Deltamas Boulevard, Cikarang",0.34774,Satu arah (u -> v)
+OSM-R2,111,E08064,4881070411,7477905136,"Jalan Deltamas Boulevard, Cikarang",0.16774,Satu arah (u -> v)
+OSM-R2,112,E24905,7477905136,6526090468,Tidak tersedia pada sumber,0.01796,Dua arah
+OSM-R2,113,E07254,6526090468,11207304466,Jalan Deltamas Boulevard,0.05191,Satu arah (u -> v)
+OSM-R2,114,E07255,11207304466,6531458277,Jalan Deltamas Boulevard,0.07829,Satu arah (u -> v)
+OSM-R2,115,E07256,6531458277,1782518183,Jalan Deltamas Boulevard,0.10984,Satu arah (u -> v)
+OSM-R2,116,E00680,1782518183,6528792520,Tidak tersedia pada sumber,0.21926,Satu arah (u -> v)
+OSM-R2,117,E00681,6528792520,4352646037,Tidak tersedia pada sumber,0.16695,Satu arah (u -> v)
+OSM-R2,118,E00682,4352646037,4352646055,Tidak tersedia pada sumber,0.23575,Satu arah (u -> v)
+OSM-R2,119,E00683,4352646055,4352646059,Tidak tersedia pada sumber,0.03933,Satu arah (u -> v)
+OSM-R2,120,E00684,4352646059,5510074382,Tidak tersedia pada sumber,0.03522,Satu arah (u -> v)
+OSM-R2,121,E00685,5510074382,4352646065,Tidak tersedia pada sumber,0.10476,Satu arah (u -> v)
+OSM-R2,122,E00686,4352646065,5510074379,Tidak tersedia pada sumber,0.04146,Satu arah (u -> v)
+OSM-R2,123,E00687,5510074379,4352646068,Tidak tersedia pada sumber,0.03018,Satu arah (u -> v)
+OSM-R2,124,E00688,4352646068,5510074370,Tidak tersedia pada sumber,0.0232,Satu arah (u -> v)
+OSM-R2,125,E00689,5510074370,5510074374,Tidak tersedia pada sumber,0.04863,Satu arah (u -> v)
+OSM-R2,126,E00690,5510074374,5510073627,Tidak tersedia pada sumber,0.11798,Satu arah (u -> v)
+OSM-R2,127,E00691,5510073627,8502460299,Tidak tersedia pada sumber,0.00247,Satu arah (u -> v)
+OSM-R2,128,E00692,8502460299,7484976251,Tidak tersedia pada sumber,0.22333,Satu arah (u -> v)
+OSM-R2,129,E00693,7484976251,7484976247,Tidak tersedia pada sumber,0.01409,Satu arah (u -> v)
+OSM-R2,130,E00694,7484976247,13063932878,Tidak tersedia pada sumber,0.39465,Satu arah (u -> v)
+OSM-R2,131,E14499,13063932878,6527718574,Tidak tersedia pada sumber,0.14429,Satu arah (u -> v)
+OSM-R2,132,E14500,6527718574,11172488676,Tidak tersedia pada sumber,0.4266,Satu arah (u -> v)
+OSM-R2,133,E14501,11172488676,11172488678,Tidak tersedia pada sumber,0.02574,Satu arah (u -> v)
+OSM-R2,134,E14502,11172488678,5510073623,Tidak tersedia pada sumber,0.26303,Satu arah (u -> v)
+OSM-R2,135,E21030,5510073623,6304974433,Tidak tersedia pada sumber,0.02171,Satu arah (u -> v)
+OSM-R2,136,E00435,6304974433,1782518173,Tidak tersedia pada sumber,0.01509,Satu arah (u -> v)
+OSM-R2,137,E21057,1782518173,5510073621,Tidak tersedia pada sumber,0.02204,Satu arah (u -> v)
+OSM-R3,1,E03018,4701919045,4701919047,Tidak tersedia pada sumber,0.03076,Dua arah
+OSM-R3,2,E03020,4701919047,4701917974,Tidak tersedia pada sumber,0.08666,Dua arah
+OSM-R3,3,E01331,4701917974,4701919049,Tidak tersedia pada sumber,0.0176,Dua arah
+OSM-R3,4,E01333,4701919049,6709569946,Tidak tersedia pada sumber,0.04259,Dua arah
+OSM-R3,5,E03265,6709569946,6709569949,Tidak tersedia pada sumber,0.14926,Dua arah
+OSM-R3,6,E24711,6709569949,4701919326,Tidak tersedia pada sumber,0.00798,Dua arah
+OSM-R3,7,E19420,4701919326,4701919325,Tidak tersedia pada sumber,0.0293,Dua arah
+OSM-R3,8,E03276,4701919325,4701919308,Tidak tersedia pada sumber,0.05872,Dua arah
+OSM-R3,9,E03278,4701919308,5461432818,Tidak tersedia pada sumber,0.06675,Dua arah
+OSM-R3,10,E03280,5461432818,4701919335,Tidak tersedia pada sumber,0.03021,Dua arah
+OSM-R3,11,E03282,4701919335,4701919334,Tidak tersedia pada sumber,0.1147,Dua arah
+OSM-R3,12,E03284,4701919334,5461432812,Tidak tersedia pada sumber,0.07802,Dua arah
+OSM-R3,13,E03286,5461432812,4701919333,Tidak tersedia pada sumber,0.00416,Dua arah
+OSM-R3,14,E11724,4701919333,5461432813,Tidak tersedia pada sumber,0.02898,Dua arah
+OSM-R3,15,E03289,5461432813,4701919338,Tidak tersedia pada sumber,0.02945,Dua arah
+OSM-R3,16,E11878,4701919338,4701919320,Tidak tersedia pada sumber,0.02672,Dua arah
+OSM-R3,17,E11876,4701919320,4701919319,Tidak tersedia pada sumber,0.03023,Dua arah
+OSM-R3,18,E11874,4701919319,4701919312,Tidak tersedia pada sumber,0.03117,Dua arah
+OSM-R3,19,E11872,4701919312,4701919304,Tidak tersedia pada sumber,0.03211,Dua arah
+OSM-R3,20,E11870,4701919304,4701919303,Tidak tersedia pada sumber,0.03775,Dua arah
+OSM-R3,21,E11868,4701919303,4701919286,Tidak tersedia pada sumber,0.04255,Dua arah
+OSM-R3,22,E11866,4701919286,4701919232,Tidak tersedia pada sumber,0.03156,Dua arah
+OSM-R3,23,E11864,4701919232,4701919237,Tidak tersedia pada sumber,0.0301,Dua arah
+OSM-R3,24,E11862,4701919237,4701919238,Tidak tersedia pada sumber,0.03102,Dua arah
+OSM-R3,25,E11860,4701919238,4701919343,Tidak tersedia pada sumber,0.03112,Dua arah
+OSM-R3,26,E11858,4701919343,4701919344,Tidak tersedia pada sumber,0.03039,Dua arah
+OSM-R3,27,E11856,4701919344,4701919349,Tidak tersedia pada sumber,0.0324,Dua arah
+OSM-R3,28,E11854,4701919349,4701919352,Tidak tersedia pada sumber,0.03162,Dua arah
+OSM-R3,29,E11852,4701919352,5461432876,Tidak tersedia pada sumber,0.03865,Dua arah
+OSM-R3,30,E11850,5461432876,5461432869,Tidak tersedia pada sumber,0.00892,Dua arah
+OSM-R3,31,E11848,5461432869,4701919683,Tidak tersedia pada sumber,0.11283,Dua arah
+OSM-R3,32,E21114,4701919683,5461432860,Tidak tersedia pada sumber,0.0205,Dua arah
+OSM-R3,33,E21112,5461432860,4701918315,Tidak tersedia pada sumber,0.0228,Dua arah
+OSM-R3,34,E21110,4701918315,4701918317,Tidak tersedia pada sumber,0.02995,Dua arah
+OSM-R3,35,E21108,4701918317,4701918319,Tidak tersedia pada sumber,0.03113,Dua arah
+OSM-R3,36,E21106,4701918319,4701918332,Tidak tersedia pada sumber,0.02969,Dua arah
+OSM-R3,37,E21104,4701918332,4701918333,Tidak tersedia pada sumber,0.03163,Dua arah
+OSM-R3,38,E21102,4701918333,4701918344,Tidak tersedia pada sumber,0.03007,Dua arah
+OSM-R3,39,E21100,4701918344,4701918345,Tidak tersedia pada sumber,0.03058,Dua arah
+OSM-R3,40,E21098,4701918345,4701918349,Tidak tersedia pada sumber,0.02707,Dua arah
+OSM-R3,41,E21096,4701918349,4701919448,Tidak tersedia pada sumber,0.02327,Dua arah
+OSM-R3,42,E21094,4701919448,4701918350,Tidak tersedia pada sumber,0.00568,Dua arah
+OSM-R3,43,E21092,4701918350,7301247696,Tidak tersedia pada sumber,0.03366,Dua arah
+OSM-R3,44,E03720,7301247696,4701919540,Tidak tersedia pada sumber,0.00815,Satu arah (u -> v)
+OSM-R3,45,E23499,4701919540,4701919519,Tidak tersedia pada sumber,0.01125,Dua arah
+OSM-R3,46,E23497,4701919519,4701919553,Tidak tersedia pada sumber,0.03296,Dua arah
+OSM-R3,47,E23495,4701919553,4701919677,Tidak tersedia pada sumber,0.01201,Dua arah
+OSM-R3,48,E23493,4701919677,4701919680,Tidak tersedia pada sumber,0.03284,Dua arah
+OSM-R3,49,E23491,4701919680,10657822181,Tidak tersedia pada sumber,0.00412,Dua arah
+OSM-R3,50,E23489,10657822181,10657822180,Tidak tersedia pada sumber,0.01797,Dua arah
+OSM-R3,51,E12006,10657822180,4701919642,Tidak tersedia pada sumber,0.00459,Dua arah
+OSM-R3,52,E12004,4701919642,4701919630,Tidak tersedia pada sumber,0.02735,Dua arah
+OSM-R3,53,E12002,4701919630,4701919621,Tidak tersedia pada sumber,0.02641,Dua arah
+OSM-R3,54,E12000,4701919621,4701919600,Tidak tersedia pada sumber,0.02888,Dua arah
+OSM-R3,55,E11998,4701919600,4701919603,Tidak tersedia pada sumber,0.0252,Dua arah
+OSM-R3,56,E11996,4701919603,4701919594,Tidak tersedia pada sumber,0.02669,Dua arah
+OSM-R3,57,E11994,4701919594,4701919591,Tidak tersedia pada sumber,0.02563,Dua arah
+OSM-R3,58,E11992,4701919591,4701919590,Tidak tersedia pada sumber,0.02621,Dua arah
+OSM-R3,59,E11990,4701919590,4701919687,Tidak tersedia pada sumber,0.04047,Dua arah
+OSM-R3,60,E03978,4701919687,4701919689,Tidak tersedia pada sumber,0.03124,Dua arah
+OSM-R3,61,E20268,4701919689,4701919706,Tidak tersedia pada sumber,0.10195,Dua arah
+OSM-R3,62,E12007,4701919706,7259734707,Tidak tersedia pada sumber,0.06167,Dua arah
+OSM-R3,63,E12009,7259734707,4701919709,Tidak tersedia pada sumber,0.02904,Dua arah
+OSM-R3,64,E04006,4701919709,4701919707,Tidak tersedia pada sumber,0.06556,Dua arah
+OSM-R3,65,E04002,4701919707,4701919719,Tidak tersedia pada sumber,0.02435,Dua arah
+OSM-R3,66,E04010,4701919719,4701919720,Tidak tersedia pada sumber,0.01535,Dua arah
+OSM-R3,67,E20922,4701919720,4701919733,Tidak tersedia pada sumber,0.13094,Dua arah
+OSM-R3,68,E18852,4701919733,6309887541,Tidak tersedia pada sumber,0.03047,Dua arah
+OSM-R3,69,E18850,6309887541,4701919735,Tidak tersedia pada sumber,0.06095,Dua arah
+OSM-R3,70,E18848,4701919735,5461433088,Tidak tersedia pada sumber,0.12782,Dua arah
+OSM-R3,71,E18846,5461433088,5461433083,Tidak tersedia pada sumber,0.04001,Dua arah
+OSM-R3,72,E18844,5461433083,6309772885,Tidak tersedia pada sumber,0.0862,Dua arah
+OSM-R3,73,E18842,6309772885,6538789808,Tidak tersedia pada sumber,0.01997,Dua arah
+OSM-R3,74,E18840,6538789808,692713339,Tidak tersedia pada sumber,0.11826,Dua arah
+OSM-R3,75,E00089,692713339,6307561382,Jalan Raya Cibarusah,0.16367,Dua arah
+OSM-R3,76,E00091,6307561382,5447368264,Jalan Raya Cibarusah,0.10303,Dua arah
+OSM-R3,77,E00093,5447368264,5455594637,Jalan Raya Cibarusah,0.12955,Dua arah
+OSM-R3,78,E00095,5455594637,6309657557,Jalan Raya Cibarusah,0.06035,Dua arah
+OSM-R3,79,E00097,6309657557,6546760136,Jalan Raya Cibarusah,0.00632,Dua arah
+OSM-R3,80,E00099,6546760136,6307582247,Jalan Raya Cibarusah,0.08595,Dua arah
+OSM-R3,81,E00101,6307582247,5447368283,Jalan Raya Cibarusah,0.07606,Dua arah
+OSM-R3,82,E00103,5447368283,6546760128,Jalan Raya Cibarusah,0.11287,Dua arah
+OSM-R3,83,E00105,6546760128,6309881344,Jalan Raya Cibarusah,0.00746,Dua arah
+OSM-R3,84,E00107,6309881344,5455595163,Jalan Raya Cibarusah,0.07823,Dua arah
+OSM-R3,85,E00109,5455595163,5655318655,Jalan Raya Cibarusah,0.27125,Dua arah
+OSM-R3,86,E00111,5655318655,4595685221,Jalan Raya Cibarusah,0.08042,Dua arah
+OSM-R3,87,E23752,4595685221,5447368309,Jalan Raya Cibarusah,0.31447,Satu arah (u -> v)
+OSM-R3,88,E23753,5447368309,6546760159,Jalan Raya Cibarusah,0.03065,Satu arah (u -> v)
+OSM-R3,89,E23754,6546760159,692713347,Jalan Raya Cibarusah,0.04615,Satu arah (u -> v)
+OSM-R3,90,E23755,692713347,5655318786,Jalan Raya Cibarusah,0.02774,Satu arah (u -> v)
+OSM-R3,91,E18700,5655318786,5655318664,Tidak tersedia pada sumber,0.00239,Dua arah
+OSM-R3,92,E18698,5655318664,11670992109,Tidak tersedia pada sumber,0.01802,Dua arah
+OSM-R3,93,E12600,11670992109,6543867908,Tidak tersedia pada sumber,0.0495,Dua arah
+OSM-R3,94,E12602,6543867908,6303586996,Tidak tersedia pada sumber,0.02562,Dua arah
+OSM-R3,95,E12604,6303586996,6543867917,Tidak tersedia pada sumber,0.08213,Dua arah
+OSM-R3,96,E12606,6543867917,8496645564,Tidak tersedia pada sumber,0.00898,Dua arah
+OSM-R3,97,E12608,8496645564,6544016649,Tidak tersedia pada sumber,0.05673,Dua arah
+OSM-R3,98,E12610,6544016649,6544016658,Tidak tersedia pada sumber,0.02348,Dua arah
+OSM-R3,99,E12612,6544016658,5655312793,Tidak tersedia pada sumber,0.02536,Dua arah
+OSM-R3,100,E12614,5655312793,5455595118,Tidak tersedia pada sumber,0.03574,Dua arah
+OSM-R3,101,E12616,5455595118,6303586743,Tidak tersedia pada sumber,0.06076,Dua arah
+OSM-R3,102,E12618,6303586743,5455595119,Tidak tersedia pada sumber,0.05538,Dua arah
+OSM-R3,103,E12620,5455595119,14230347163,Tidak tersedia pada sumber,0.11974,Dua arah
+OSM-R3,104,E12622,14230347163,8496645566,Tidak tersedia pada sumber,0.0601,Dua arah
+OSM-R3,105,E12624,8496645566,5455594045,Tidak tersedia pada sumber,0.03955,Dua arah
+OSM-R3,106,E12626,5455594045,12154718333,Tidak tersedia pada sumber,0.03906,Dua arah
+OSM-R3,107,E12628,12154718333,6543865178,Tidak tersedia pada sumber,0.00418,Dua arah
+OSM-R3,108,E12630,6543865178,5455595103,Tidak tersedia pada sumber,0.14479,Dua arah
+OSM-R3,109,E12632,5455595103,5655109391,Tidak tersedia pada sumber,0.02809,Dua arah
+OSM-R3,110,E12634,5655109391,5455594041,Tidak tersedia pada sumber,0.10018,Dua arah
+OSM-R3,111,E09554,5455594041,5447368392,Jalan Pilar,0.11216,Dua arah
+OSM-R3,112,E09556,5447368392,6303586754,Jalan Pilar,0.0258,Dua arah
+OSM-R3,113,E09558,6303586754,5447368357,Jalan Pilar,0.08807,Dua arah
+OSM-R3,114,E09560,5447368357,5655109401,Jalan Pilar,0.2015,Dua arah
+OSM-R3,115,E09562,5655109401,6303790930,Jalan Pilar,0.01912,Dua arah
+OSM-R3,116,E09564,6303790930,5655109398,Jalan Pilar,0.01206,Dua arah
+OSM-R3,117,E09566,5655109398,5447368557,Jalan Pilar,0.07927,Dua arah
+OSM-R3,118,E09568,5447368557,6544016799,Jalan Pilar,0.00681,Dua arah
+OSM-R3,119,E09570,6544016799,5447368740,Jalan Pilar,0.1551,Dua arah
+OSM-R3,120,E09572,5447368740,5655109352,Jalan Pilar,0.0892,Dua arah
+OSM-R3,121,E09574,5655109352,9100459330,Jalan Pilar,0.06677,Dua arah
+OSM-R3,122,E09576,9100459330,5455595225,Jalan Pilar,0.15521,Dua arah
+OSM-R3,123,E09578,5455595225,6303585666,Jalan Pilar,0.16011,Dua arah
+OSM-R3,124,E09580,6303585666,5447368731,Jalan Pilar,0.03983,Dua arah
+OSM-R3,125,E09582,5447368731,5447368681,Jalan Pilar,0.0131,Dua arah
+OSM-R3,126,E09584,5447368681,5455595245,Jalan Pilar,0.06409,Dua arah
+OSM-R3,127,E09586,5455595245,6544016593,Jalan Pilar,0.04402,Dua arah
+OSM-R3,128,E09588,6544016593,5662628937,Jalan Pilar,0.0651,Dua arah
+OSM-R3,129,E09590,5662628937,5662628935,Jalan Pilar,0.05061,Dua arah
+OSM-R3,130,E09592,5662628935,9015880177,Jalan Pilar,0.01504,Dua arah
+OSM-R3,131,E09594,9015880177,5447368698,Jalan Pilar,0.05376,Dua arah
+OSM-R3,132,E09596,5447368698,6543816249,Jalan Pilar,0.10936,Dua arah
+OSM-R3,133,E09598,6543816249,6543816251,Jalan Pilar,0.03478,Dua arah
+OSM-R3,134,E09600,6543816251,5447368725,Jalan Pilar,0.04621,Dua arah
+OSM-R3,135,E09602,5447368725,6517842419,Jalan Pilar,0.03883,Dua arah
+OSM-R3,136,E09604,6517842419,5447368723,Jalan Pilar,0.00572,Dua arah
+OSM-R3,137,E09606,5447368723,5455594962,Jalan Pilar,0.07339,Dua arah
+OSM-R3,138,E09608,5455594962,5447368718,Jalan Pilar,0.15595,Dua arah
+OSM-R3,139,E09610,5447368718,5455594582,Jalan Pilar,0.11496,Dua arah
+OSM-R3,140,E09612,5455594582,5507227579,Jalan Pilar,0.16187,Dua arah
+OSM-R3,141,E09614,5507227579,5447368712,Jalan Pilar,0.01176,Dua arah
+OSM-R3,142,E09616,5447368712,5447368710,Jalan Pilar,0.08387,Dua arah
+OSM-R3,143,E19796,5447368710,5507227576,Tidak tersedia pada sumber,0.0742,Dua arah
+OSM-R3,144,E19798,5507227576,5447368706,Tidak tersedia pada sumber,0.09652,Dua arah
+OSM-R3,145,E24654,5447368706,5507226152,Tidak tersedia pada sumber,0.06279,Dua arah
+OSM-R3,146,E21483,5507226152,5507226150,Tidak tersedia pada sumber,0.03245,Dua arah
+OSM-R3,147,E24321,5507226150,5447368704,Jalan Karet 5,0.04539,Dua arah
+OSM-R3,148,E09553,5447368704,5447368973,Jalan Karet Raya,0.29094,Dua arah
+OSM-R3,149,E09735,5447368973,7012997899,Jalan Karet Raya,0.01182,Dua arah
+OSM-R3,150,E25432,7012997899,7012997898,Jalan Karet 3,0.01362,Satu arah (u -> v)
+OSM-R3,151,E20286,7012997898,5025397740,Jalan Karet 3,0.49853,Dua arah
+OSM-R3,152,E08038,5025397740,5025397739,Jalan Karet 3,0.03202,Dua arah
+OSM-R3,153,E21491,5025397739,1333273291,Jalan Karet 3,0.17618,Dua arah
+OSM-R3,154,E13630,1333273291,6538635558,Jalan Ketapang,0.14841,Dua arah
+OSM-R3,155,E25278,6538635558,8573644868,Tidak tersedia pada sumber,0.04184,Dua arah
+OSM-R3,156,E25280,8573644868,12734194462,Tidak tersedia pada sumber,0.27118,Dua arah
+OSM-R3,157,E25282,12734194462,5507227413,Tidak tersedia pada sumber,0.01371,Dua arah
+OSM-R3,158,E23794,5507227413,11081738821,Jalan Gunung Tangkuban Perahu,0.09323,Satu arah (u -> v)
+OSM-R3,159,E23795,11081738821,4352644750,Jalan Gunung Tangkuban Perahu,0.00577,Satu arah (u -> v)
+OSM-R3,160,E23796,4352644750,1392130056,Jalan Gunung Tangkuban Perahu,0.0365,Satu arah (u -> v)
+OSM-R3,161,E23797,1392130056,4352644758,Jalan Gunung Tangkuban Perahu,0.01851,Satu arah (u -> v)
+OSM-R3,162,E23798,4352644758,1283997250,Jalan Gunung Tangkuban Perahu,0.1423,Satu arah (u -> v)
+OSM-R3,163,E05928,1283997250,1283997154,Tidak tersedia pada sumber,0.01391,Satu arah (u -> v)
+OSM-R3,164,E00288,1283997154,5025397624,Tidak tersedia pada sumber,0.15641,Satu arah (u -> v)
+OSM-R3,165,E08023,5025397624,5025397626,Tidak tersedia pada sumber,0.03084,Satu arah (u -> v)
+OSM-R3,166,E08024,5025397626,1283773726,Tidak tersedia pada sumber,0.03254,Satu arah (u -> v)
+OSM-R3,167,E00250,1283773726,1283773727,Tidak tersedia pada sumber,0.02539,Satu arah (u -> v)
+OSM-R3,168,E00251,1283773727,1283773712,Tidak tersedia pada sumber,0.00568,Satu arah (u -> v)
+OSM-R3,169,E00245,1283773712,1283773720,Tidak tersedia pada sumber,0.01136,Satu arah (u -> v)
+OSM-R3,170,E00246,1283773720,1283773717,Tidak tersedia pada sumber,0.02728,Satu arah (u -> v)
+OSM-R3,171,E00278,1283773717,1284026097,Jalan Majapahit,0.18973,Satu arah (u -> v)
+OSM-R3,172,E00279,1284026097,7249327468,Jalan Majapahit,0.01662,Satu arah (u -> v)
+OSM-R3,173,E26136,7249327468,6538656990,Jalan Majapahit,0.24614,Satu arah (u -> v)
+OSM-R3,174,E26137,6538656990,5507227384,Jalan Majapahit,0.23158,Satu arah (u -> v)
+OSM-R3,175,E26138,5507227384,5507227382,Jalan Majapahit,0.01243,Satu arah (u -> v)
+OSM-R3,176,E26139,5507227382,4352645133,Jalan Majapahit,0.20004,Satu arah (u -> v)
+OSM-R3,177,E26140,4352645133,1283993087,Jalan Majapahit,0.15433,Satu arah (u -> v)
+OSM-R3,178,E00289,1283993087,1283993125,Tidak tersedia pada sumber,0.01077,Satu arah (u -> v)
+OSM-R3,179,E00343,1283993125,1782518094,Jalan Mataram,0.38769,Satu arah (u -> v)
+OSM-R3,180,E00344,1782518094,4464013366,Jalan Mataram,0.0117,Satu arah (u -> v)
+OSM-R3,181,E00345,4464013366,13700410293,Jalan Mataram,0.27485,Satu arah (u -> v)
+OSM-R3,182,E00346,13700410293,5507226128,Jalan Mataram,0.0348,Satu arah (u -> v)
+OSM-R3,183,E00347,5507226128,4881070366,Jalan Mataram,0.20901,Satu arah (u -> v)
+OSM-R3,184,E00348,4881070366,5507226130,Jalan Mataram,0.23166,Satu arah (u -> v)
+OSM-R3,185,E00349,5507226130,5507227586,Jalan Mataram,0.00779,Satu arah (u -> v)
+OSM-R3,186,E23283,5507227586,4881070369,Jalan Mataram,0.01647,Satu arah (u -> v)
+OSM-R3,187,E21506,4881070369,4881070370,Jalan Mataram,0.01053,Satu arah (u -> v)
+OSM-R3,188,E23254,4881070370,4352645164,Orange County Boulevard,0.01337,Satu arah (u -> v)
+OSM-R3,189,E01094,4352645164,6583144786,Orange County Boulevard,0.20058,Satu arah (u -> v)
+OSM-R3,190,E01095,6583144786,12109378950,Orange County Boulevard,0.42236,Satu arah (u -> v)
+OSM-R3,191,E01096,12109378950,4352645169,Orange County Boulevard,0.28342,Satu arah (u -> v)
+OSM-R3,192,E23292,4352645169,6568322590,Orange County Boulevard,0.0099,Satu arah (u -> v)
+OSM-R3,193,E23293,6568322590,4873553304,Orange County Boulevard,0.41438,Satu arah (u -> v)
+OSM-R3,194,E25128,4873553304,4644076309,Orange County Boulevard,0.01193,Satu arah (u -> v)
+OSM-R3,195,E23253,4644076309,7247047715,Jalan Deltamas Boulevard,0.05022,Satu arah (u -> v)
+OSM-R3,196,E07192,7247047715,1782518105,Jalan Deltamas Boulevard,0.41586,Satu arah (u -> v)
+OSM-R3,197,E25974,1782518105,1782518140,Jalan Deltamas Boulevard,0.26905,Satu arah (u -> v)
+OSM-R3,198,E16075,1782518140,1782518142,Jalan Deltamas Boulevard,0.02659,Satu arah (u -> v)
+OSM-R3,199,E24055,1782518142,5521645068,Jalan Ganesha Boulevard,0.36384,Satu arah (u -> v)
+OSM-R3,200,E15365,5521645068,5521645058,Tidak tersedia pada sumber,0.1505,Satu arah (u -> v)
+OSM-R3,201,E20323,5521645058,7039691084,Tidak tersedia pada sumber,0.01393,Satu arah (u -> v)
+OSM-R3,202,E20324,7039691084,7039691087,Tidak tersedia pada sumber,0.01393,Satu arah (u -> v)
+OSM-R3,203,E20325,7039691087,7039691098,Tidak tersedia pada sumber,0.05572,Satu arah (u -> v)
+OSM-R3,204,E20307,7039691098,11286864541,Tidak tersedia pada sumber,0.30214,Satu arah (u -> v)
+OSM-R3,205,E20308,11286864541,11286864555,Tidak tersedia pada sumber,0.03333,Satu arah (u -> v)
+OSM-R3,206,E20309,11286864555,11286864520,Tidak tersedia pada sumber,0.02062,Satu arah (u -> v)
+OSM-R3,207,E20300,11286864520,11286864521,Tidak tersedia pada sumber,0.01361,Satu arah (u -> v)
+OSM-R3,208,E20301,11286864521,13063969320,Tidak tersedia pada sumber,0.04542,Satu arah (u -> v)
+OSM-R3,209,E20302,13063969320,5521644986,Tidak tersedia pada sumber,0.18082,Satu arah (u -> v)
+OSM-R3,210,E15339,5521644986,10901054273,Tidak tersedia pada sumber,0.04936,Dua arah
+OSM-R3,211,E21019,10901054273,10901054259,Tidak tersedia pada sumber,0.01616,Satu arah (u -> v)
+OSM-R3,212,E21020,10901054259,10901054265,Tidak tersedia pada sumber,0.48257,Satu arah (u -> v)
+OSM-R3,213,E21021,10901054265,10901054269,Tidak tersedia pada sumber,0.03553,Satu arah (u -> v)
+OSM-R3,214,E21022,10901054269,10901054272,Tidak tersedia pada sumber,0.01418,Satu arah (u -> v)
+OSM-R3,215,E21052,10901054272,10901054268,Tidak tersedia pada sumber,0.02044,Satu arah (u -> v)
+OSM-R3,216,E21053,10901054268,10901054266,Tidak tersedia pada sumber,0.0259,Satu arah (u -> v)
+OSM-R3,217,E21054,10901054266,10901054262,Tidak tersedia pada sumber,0.17357,Satu arah (u -> v)
+OSM-R3,218,E21055,10901054262,10901054260,Tidak tersedia pada sumber,0.14595,Satu arah (u -> v)
+OSM-R3,219,E21056,10901054260,1782518173,Tidak tersedia pada sumber,0.04107,Satu arah (u -> v)
+OSM-R3,220,E21057,1782518173,5510073621,Tidak tersedia pada sumber,0.02204,Satu arah (u -> v)
+OSM-R4,1,E03017,4701919045,5665540667,Tidak tersedia pada sumber,0.01108,Dua arah
+OSM-R4,2,E03015,5665540667,4701919043,Tidak tersedia pada sumber,0.01596,Dua arah
+OSM-R4,3,E03013,4701919043,4701919041,Tidak tersedia pada sumber,0.0267,Dua arah
+OSM-R4,4,E03011,4701919041,4701918887,Tidak tersedia pada sumber,0.0159,Dua arah
+OSM-R4,5,E03009,4701918887,4701919039,Tidak tersedia pada sumber,0.01201,Dua arah
+OSM-R4,6,E03007,4701919039,4701918888,Tidak tersedia pada sumber,0.01535,Dua arah
+OSM-R4,7,E03005,4701918888,4701919037,Tidak tersedia pada sumber,0.0105,Dua arah
+OSM-R4,8,E02872,4701919037,4701919053,Tidak tersedia pada sumber,0.08321,Dua arah
+OSM-R4,9,E02893,4701919053,4701919054,Tidak tersedia pada sumber,0.02483,Dua arah
+OSM-R4,10,E02891,4701919054,4701919056,Tidak tersedia pada sumber,0.02909,Dua arah
+OSM-R4,11,E02889,4701919056,4701919057,Tidak tersedia pada sumber,0.03116,Dua arah
+OSM-R4,12,E02957,4701919057,4701919086,Tidak tersedia pada sumber,0.0258,Dua arah
+OSM-R4,13,E02955,4701919086,4701919084,Tidak tersedia pada sumber,0.02731,Dua arah
+OSM-R4,14,E02953,4701919084,4701919079,Tidak tersedia pada sumber,0.02777,Dua arah
+OSM-R4,15,E02951,4701919079,4701919082,Tidak tersedia pada sumber,0.02708,Dua arah
+OSM-R4,16,E02949,4701919082,4701919189,Tidak tersedia pada sumber,0.02728,Dua arah
+OSM-R4,17,E02972,4701919189,4701919074,Tidak tersedia pada sumber,0.06023,Dua arah
+OSM-R4,18,E02974,4701919074,4701919197,Tidak tersedia pada sumber,0.04972,Dua arah
+OSM-R4,19,E19624,4701919197,4701919196,Tidak tersedia pada sumber,0.02687,Dua arah
+OSM-R4,20,E02960,4701919196,4701919195,Tidak tersedia pada sumber,0.02702,Dua arah
+OSM-R4,21,E02966,4701919195,5665540830,Tidak tersedia pada sumber,0.0924,Satu arah (u -> v)
+OSM-R4,22,E02967,5665540830,4701919204,Tidak tersedia pada sumber,0.00813,Satu arah (u -> v)
+OSM-R4,23,E21426,4701919204,4701919198,Tidak tersedia pada sumber,0.02665,Dua arah
+OSM-R4,24,E21428,4701919198,4701919203,Tidak tersedia pada sumber,0.02197,Dua arah
+OSM-R4,25,E11901,4701919203,6309501905,Tidak tersedia pada sumber,0.01438,Dua arah
+OSM-R4,26,E11903,6309501905,4701919368,Tidak tersedia pada sumber,0.00814,Dua arah
+OSM-R4,27,E11905,4701919368,4701919475,Tidak tersedia pada sumber,0.07518,Dua arah
+OSM-R4,28,E03637,4701919475,5665540841,Tidak tersedia pada sumber,0.00505,Dua arah
+OSM-R4,29,E16730,5665540841,4701919474,Tidak tersedia pada sumber,0.02911,Dua arah
+OSM-R4,30,E03632,4701919474,4701919473,Tidak tersedia pada sumber,0.09123,Dua arah
+OSM-R4,31,E03653,4701919473,4701919470,Tidak tersedia pada sumber,0.03083,Dua arah
+OSM-R4,32,E03651,4701919470,4701919467,Tidak tersedia pada sumber,0.03155,Dua arah
+OSM-R4,33,E03629,4701919467,4701919468,Tidak tersedia pada sumber,0.11423,Dua arah
+OSM-R4,34,E03697,4701919468,4701918239,Tidak tersedia pada sumber,0.03784,Dua arah
+OSM-R4,35,E03695,4701918239,4701919512,Tidak tersedia pada sumber,0.03318,Dua arah
+OSM-R4,36,E03698,4701919512,4701919510,Tidak tersedia pada sumber,0.01038,Satu arah (u -> v)
+OSM-R4,37,E03699,4701919510,4701919508,Tidak tersedia pada sumber,0.01562,Satu arah (u -> v)
+OSM-R4,38,E01665,4701919508,4701918247,Tidak tersedia pada sumber,0.0328,Dua arah
+OSM-R4,39,E11713,4701918247,4701918235,Tidak tersedia pada sumber,0.12258,Dua arah
+OSM-R4,40,E18950,4701918235,6595542878,Tidak tersedia pada sumber,0.02332,Dua arah
+OSM-R4,41,E18948,6595542878,5461432802,Tidak tersedia pada sumber,0.03361,Dua arah
+OSM-R4,42,E03731,5461432802,4701918230,Tidak tersedia pada sumber,0.01958,Satu arah (u -> v)
+OSM-R4,43,E03732,4701918230,5461430849,Tidak tersedia pada sumber,0.032,Satu arah (u -> v)
+OSM-R4,44,E11158,5461430849,5461430848,Tidak tersedia pada sumber,0.01437,Satu arah (u -> v)
+OSM-R4,45,E11149,5461430848,4701918231,Tidak tersedia pada sumber,0.01075,Satu arah (u -> v)
+OSM-R4,46,E11150,4701918231,8810894299,Tidak tersedia pada sumber,0.04478,Satu arah (u -> v)
+OSM-R4,47,E11151,8810894299,4701918189,Tidak tersedia pada sumber,0.02419,Satu arah (u -> v)
+OSM-R4,48,E11152,4701918189,4701918127,Tidak tersedia pada sumber,0.11685,Satu arah (u -> v)
+OSM-R4,49,E11153,4701918127,7310830538,Tidak tersedia pada sumber,0.06196,Satu arah (u -> v)
+OSM-R4,50,E11154,7310830538,4701918203,Tidak tersedia pada sumber,0.18462,Satu arah (u -> v)
+OSM-R4,51,E11155,4701918203,7244111043,Tidak tersedia pada sumber,0.22962,Satu arah (u -> v)
+OSM-R4,52,E11156,7244111043,7244111036,Tidak tersedia pada sumber,0.05091,Satu arah (u -> v)
+OSM-R4,53,E11157,7244111036,4701918197,Tidak tersedia pada sumber,0.04837,Satu arah (u -> v)
+OSM-R4,54,E00053,4701918197,6309937883,Jalan Raya Cibarusah,0.00707,Dua arah
+OSM-R4,55,E12263,6309937883,5461433204,Tidak tersedia pada sumber,0.0569,Dua arah
+OSM-R4,56,E12265,5461433204,5461430996,Tidak tersedia pada sumber,0.02786,Dua arah
+OSM-R4,57,E12267,5461430996,7257406059,Tidak tersedia pada sumber,0.31358,Dua arah
+OSM-R4,58,E12300,7257406059,11219213108,Tidak tersedia pada sumber,0.23467,Dua arah
+OSM-R4,59,E12302,11219213108,4701919946,Tidak tersedia pada sumber,0.08083,Dua arah
+OSM-R4,60,E00157,4701919946,4701919925,Tidak tersedia pada sumber,0.00537,Dua arah
+OSM-R4,61,E12293,4701919925,5665540687,Tidak tersedia pada sumber,0.01157,Satu arah (u -> v)
+OSM-R4,62,E12294,5665540687,4701919926,Tidak tersedia pada sumber,0.05612,Satu arah (u -> v)
+OSM-R4,63,E12295,4701919926,4701919843,Tidak tersedia pada sumber,0.04381,Satu arah (u -> v)
+OSM-R4,64,E12296,4701919843,6310400668,Tidak tersedia pada sumber,0.05321,Satu arah (u -> v)
+OSM-R4,65,E17935,6310400668,7259734783,Tidak tersedia pada sumber,0.00706,Dua arah
+OSM-R4,66,E04070,7259734783,4701919777,Jalan Sadar I,0.16655,Dua arah
+OSM-R4,67,E19733,4701919777,4701919780,Tidak tersedia pada sumber,0.0364,Dua arah
+OSM-R4,68,E04072,4701919780,4701919779,Jalan Sadar II,0.11618,Dua arah
+OSM-R4,69,E04052,4701919779,6538789833,Jalan Anggrek 1,0.00909,Dua arah
+OSM-R4,70,E09195,6538789833,5447368242,Jalan Anggrek 6,0.00331,Dua arah
+OSM-R4,71,E18190,5447368242,5447368241,Tidak tersedia pada sumber,0.03088,Dua arah
+OSM-R4,72,E18188,5447368241,5447368245,Tidak tersedia pada sumber,0.02591,Dua arah
+OSM-R4,73,E18186,5447368245,7259734762,Tidak tersedia pada sumber,0.00556,Dua arah
+OSM-R4,74,E18184,7259734762,5447368238,Tidak tersedia pada sumber,0.02279,Dua arah
+OSM-R4,75,E18182,5447368238,5447368246,Tidak tersedia pada sumber,0.0302,Dua arah
+OSM-R4,76,E18180,5447368246,5447368233,Tidak tersedia pada sumber,0.02796,Dua arah
+OSM-R4,77,E18178,5447368233,5447368247,Tidak tersedia pada sumber,0.02829,Dua arah
+OSM-R4,78,E18176,5447368247,5447368248,Tidak tersedia pada sumber,0.02989,Dua arah
+OSM-R4,79,E22039,5447368248,6538726326,Tidak tersedia pada sumber,0.09835,Dua arah
+OSM-R4,80,E04145,6538726326,6538726328,Jalan Al-Mukhlisin,0.0179,Dua arah
+OSM-R4,81,E04147,6538726328,11953759738,Jalan Al-Mukhlisin,0.06219,Dua arah
+OSM-R4,82,E10024,11953759738,14230204971,Tidak tersedia pada sumber,0.1358,Dua arah
+OSM-R4,83,E10022,14230204971,5447368282,Tidak tersedia pada sumber,0.20475,Dua arah
+OSM-R4,84,E09217,5447368282,5447368283,Tidak tersedia pada sumber,0.0947,Dua arah
+OSM-R4,85,E00103,5447368283,6546760128,Jalan Raya Cibarusah,0.11287,Dua arah
+OSM-R4,86,E00105,6546760128,6309881344,Jalan Raya Cibarusah,0.00746,Dua arah
+OSM-R4,87,E00107,6309881344,5455595163,Jalan Raya Cibarusah,0.07823,Dua arah
+OSM-R4,88,E10163,5455595163,5655312767,Tidak tersedia pada sumber,0.3312,Dua arah
+OSM-R4,89,E16178,5655312767,5455595148,Tidak tersedia pada sumber,0.12557,Dua arah
+OSM-R4,90,E10169,5455595148,5455595145,Tidak tersedia pada sumber,0.02346,Dua arah
+OSM-R4,91,E10171,5455595145,6303587025,Tidak tersedia pada sumber,0.04874,Dua arah
+OSM-R4,92,E10173,6303587025,6303587022,Tidak tersedia pada sumber,0.07072,Dua arah
+OSM-R4,93,E10175,6303587022,6303587021,Tidak tersedia pada sumber,0.01392,Dua arah
+OSM-R4,94,E10177,6303587021,6543867925,Tidak tersedia pada sumber,0.03278,Dua arah
+OSM-R4,95,E10179,6543867925,5455595128,Tidak tersedia pada sumber,0.33631,Dua arah
+OSM-R4,96,E10181,5455595128,6303790922,Tidak tersedia pada sumber,0.10853,Dua arah
+OSM-R4,97,E10183,6303790922,5455595126,Tidak tersedia pada sumber,0.02078,Dua arah
+OSM-R4,98,E10185,5455595126,5455595115,Tidak tersedia pada sumber,0.01752,Dua arah
+OSM-R4,99,E10160,5455595115,5655312788,Tidak tersedia pada sumber,0.04293,Dua arah
+OSM-R4,100,E10158,5655312788,6543865176,Tidak tersedia pada sumber,0.05338,Dua arah
+OSM-R4,101,E10156,6543865176,6303790887,Tidak tersedia pada sumber,0.02446,Dua arah
+OSM-R4,102,E10154,6303790887,5455595108,Tidak tersedia pada sumber,0.05921,Dua arah
+OSM-R4,103,E10152,5455595108,5455595107,Tidak tersedia pada sumber,0.05769,Dua arah
+OSM-R4,104,E10150,5455595107,5655109393,Tidak tersedia pada sumber,0.07627,Dua arah
+OSM-R4,105,E16152,5655109393,5455595092,Tidak tersedia pada sumber,0.0707,Dua arah
+OSM-R4,106,E10142,5455595092,6303586763,Tidak tersedia pada sumber,0.04427,Dua arah
+OSM-R4,107,E10140,6303586763,5455595097,Tidak tersedia pada sumber,0.02282,Dua arah
+OSM-R4,108,E10138,5455595097,6303586774,Tidak tersedia pada sumber,0.05675,Dua arah
+OSM-R4,109,E10136,6303586774,6303586777,Tidak tersedia pada sumber,0.0402,Dua arah
+OSM-R4,110,E10134,6303586777,5455595103,Tidak tersedia pada sumber,0.16596,Dua arah
+OSM-R4,111,E12632,5455595103,5655109391,Tidak tersedia pada sumber,0.02809,Dua arah
+OSM-R4,112,E12634,5655109391,5455594041,Tidak tersedia pada sumber,0.10018,Dua arah
+OSM-R4,113,E12636,5455594041,6543865180,Tidak tersedia pada sumber,0.00911,Dua arah
+OSM-R4,114,E12638,6543865180,5455594039,Tidak tersedia pada sumber,0.01375,Dua arah
+OSM-R4,115,E12640,5455594039,6303586749,Tidak tersedia pada sumber,0.00826,Dua arah
+OSM-R4,116,E12642,6303586749,8496599898,Tidak tersedia pada sumber,0.04782,Dua arah
+OSM-R4,117,E12644,8496599898,6543867998,Tidak tersedia pada sumber,0.02174,Dua arah
+OSM-R4,118,E12646,6543867998,5461602089,Tidak tersedia pada sumber,1.04068,Dua arah
+OSM-R4,119,E12571,5461602089,5447368361,Tidak tersedia pada sumber,0.02379,Dua arah
+OSM-R4,120,E12599,5447368361,13197129341,Tidak tersedia pada sumber,0.2798,Dua arah
+OSM-R4,121,E12597,13197129341,5507699337,Tidak tersedia pada sumber,0.20079,Dua arah
+OSM-R4,122,E12595,5507699337,12848878776,Tidak tersedia pada sumber,0.18052,Dua arah
+OSM-R4,123,E12593,12848878776,5242407111,Tidak tersedia pada sumber,0.1157,Dua arah
+OSM-R4,124,E12591,5242407111,5507699119,Tidak tersedia pada sumber,0.2792,Dua arah
+OSM-R4,125,E12589,5507699119,5242441886,Tidak tersedia pada sumber,0.09166,Dua arah
+OSM-R4,126,E12587,5242441886,5242406402,Tidak tersedia pada sumber,0.09685,Dua arah
+OSM-R4,127,E12585,5242406402,5507699114,Tidak tersedia pada sumber,0.18636,Dua arah
+OSM-R4,128,E12583,5507699114,5655109356,Tidak tersedia pada sumber,0.08674,Dua arah
+OSM-R4,129,E12581,5655109356,5507699108,Tidak tersedia pada sumber,0.06145,Dua arah
+OSM-R4,130,E12579,5507699108,5507698235,Tidak tersedia pada sumber,0.01858,Dua arah
+OSM-R4,131,E12577,5507698235,5507698241,Tidak tersedia pada sumber,0.08523,Dua arah
+OSM-R4,132,E12575,5507698241,5507698239,Tidak tersedia pada sumber,0.02581,Dua arah
+OSM-R4,133,E12573,5507698239,5474976576,Tidak tersedia pada sumber,0.02265,Dua arah
+OSM-R4,134,E14048,5474976576,5242406392,Tidak tersedia pada sumber,0.03218,Dua arah
+OSM-R4,135,E14050,5242406392,5242406390,Tidak tersedia pada sumber,0.08169,Dua arah
+OSM-R4,136,E14052,5242406390,5242406388,Tidak tersedia pada sumber,0.11812,Dua arah
+OSM-R4,137,E14054,5242406388,5242407123,Tidak tersedia pada sumber,0.12055,Dua arah
+OSM-R4,138,E14056,5242407123,5242427637,Tidak tersedia pada sumber,0.19596,Dua arah
+OSM-R4,139,E14058,5242427637,5507698253,Tidak tersedia pada sumber,0.03373,Dua arah
+OSM-R4,140,E14060,5507698253,5242407134,Tidak tersedia pada sumber,0.20071,Dua arah
+OSM-R4,141,E14062,5242407134,5242407137,Tidak tersedia pada sumber,0.09591,Dua arah
+OSM-R4,142,E17301,5242407137,5242407138,Tidak tersedia pada sumber,0.01491,Dua arah
+OSM-R4,143,E17299,5242407138,7246644024,Tidak tersedia pada sumber,0.14012,Dua arah
+OSM-R4,144,E20612,7246644024,5474977190,Tidak tersedia pada sumber,0.06864,Dua arah
+OSM-R4,145,E14046,5474977190,5242407145,Tidak tersedia pada sumber,0.03246,Dua arah
+OSM-R4,146,E08556,5242407145,5242407157,Tidak tersedia pada sumber,0.29332,Dua arah
+OSM-R4,147,E08554,5242407157,5242407159,Tidak tersedia pada sumber,0.07967,Dua arah
+OSM-R4,148,E08552,5242407159,6702782180,Tidak tersedia pada sumber,0.03562,Dua arah
+OSM-R4,149,E08550,6702782180,5507698071,Tidak tersedia pada sumber,0.10589,Dua arah
+OSM-R4,150,E08548,5507698071,5507698067,Tidak tersedia pada sumber,0.24946,Dua arah
+OSM-R4,151,E08546,5507698067,6705193146,Tidak tersedia pada sumber,0.19866,Dua arah
+OSM-R4,152,E08544,6705193146,5242407175,Tidak tersedia pada sumber,0.03268,Dua arah
+OSM-R4,153,E08542,5242407175,5474977350,Tidak tersedia pada sumber,0.18808,Dua arah
+OSM-R4,154,E08540,5474977350,5242407210,Tidak tersedia pada sumber,0.19997,Dua arah
+OSM-R4,155,E08538,5242407210,5242407178,Tidak tersedia pada sumber,0.10017,Dua arah
+OSM-R4,156,E08536,5242407178,5242407179,Tidak tersedia pada sumber,0.02324,Dua arah
+OSM-R4,157,E08534,5242407179,5509955917,Tidak tersedia pada sumber,0.00781,Dua arah
+OSM-R4,158,E14350,5509955917,5474977600,Tidak tersedia pada sumber,0.05974,Dua arah
+OSM-R4,159,E13295,5474977600,5474977603,Tidak tersedia pada sumber,0.13066,Dua arah
+OSM-R4,160,E13299,5474977603,5509955950,Tidak tersedia pada sumber,0.0549,Dua arah
+OSM-R4,161,E13301,5509955950,5242407198,Tidak tersedia pada sumber,0.03512,Dua arah
+OSM-R4,162,E23406,5242407198,5242407197,Tidak tersedia pada sumber,0.01891,Dua arah
+OSM-R4,163,E23404,5242407197,5474977608,Tidak tersedia pada sumber,0.11056,Dua arah
+OSM-R4,164,E23402,5474977608,5242407194,Tidak tersedia pada sumber,0.02473,Dua arah
+OSM-R4,165,E23400,5242407194,6518214720,Tidak tersedia pada sumber,0.14274,Dua arah
+OSM-R4,166,E23398,6518214720,5474977609,Tidak tersedia pada sumber,0.04501,Dua arah
+OSM-R4,167,E23396,5474977609,5509956469,Tidak tersedia pada sumber,0.01791,Dua arah
+OSM-R4,168,E23394,5509956469,5509956544,Tidak tersedia pada sumber,0.00659,Dua arah
+OSM-R4,169,E23392,5509956544,5509955989,Tidak tersedia pada sumber,0.06585,Dua arah
+OSM-R4,170,E23390,5509955989,5242407191,Tidak tersedia pada sumber,0.07094,Dua arah
+OSM-R4,171,E23388,5242407191,12850056370,Tidak tersedia pada sumber,0.05221,Dua arah
+OSM-R4,172,E23386,12850056370,5509955526,Tidak tersedia pada sumber,0.02679,Dua arah
+OSM-R4,173,E23384,5509955526,5242407190,Tidak tersedia pada sumber,0.05501,Dua arah
+OSM-R4,174,E23382,5242407190,5509955760,Tidak tersedia pada sumber,0.01191,Dua arah
+OSM-R4,175,E23380,5509955760,6518214770,Tidak tersedia pada sumber,0.18363,Dua arah
+OSM-R4,176,E23378,6518214770,6518214769,Tidak tersedia pada sumber,0.00432,Dua arah
+OSM-R4,177,E14332,6518214769,5509955363,Tidak tersedia pada sumber,0.03215,Dua arah
+OSM-R4,178,E14267,5509955363,5509955347,Tidak tersedia pada sumber,0.03216,Dua arah
+OSM-R4,179,E14269,5509955347,5509956515,Tidak tersedia pada sumber,0.02538,Dua arah
+OSM-R4,180,E23370,5509956515,5474977775,Tidak tersedia pada sumber,0.00853,Dua arah
+OSM-R4,181,E23368,5474977775,5509955886,Tidak tersedia pada sumber,0.05185,Dua arah
+OSM-R4,182,E23366,5509955886,5509955462,Tidak tersedia pada sumber,0.00574,Dua arah
+OSM-R4,183,E23364,5509955462,5509956254,Tidak tersedia pada sumber,0.02885,Dua arah
+OSM-R4,184,E23362,5509956254,5509956340,Tidak tersedia pada sumber,0.1499,Dua arah
+OSM-R4,185,E23360,5509956340,5509955414,Tidak tersedia pada sumber,0.05801,Dua arah
+OSM-R4,186,E23358,5509955414,1782518259,Tidak tersedia pada sumber,0.02947,Dua arah
+OSM-R4,187,E08059,1782518259,1782521845,"Jalan Deltamas Boulevard, Cikarang",0.20115,Satu arah (u -> v)
+OSM-R4,188,E08060,1782521845,1782518226,"Jalan Deltamas Boulevard, Cikarang",0.40207,Satu arah (u -> v)
+OSM-R4,189,E08061,1782518226,5039392543,"Jalan Deltamas Boulevard, Cikarang",0.93414,Satu arah (u -> v)
+OSM-R4,190,E08062,5039392543,1782518197,"Jalan Deltamas Boulevard, Cikarang",0.01246,Satu arah (u -> v)
+OSM-R4,191,E08063,1782518197,4881070411,"Jalan Deltamas Boulevard, Cikarang",0.34774,Satu arah (u -> v)
+OSM-R4,192,E08064,4881070411,7477905136,"Jalan Deltamas Boulevard, Cikarang",0.16774,Satu arah (u -> v)
+OSM-R4,193,E08065,7477905136,5507226075,"Jalan Deltamas Boulevard, Cikarang",0.34583,Satu arah (u -> v)
+OSM-R4,194,E08066,5507226075,11883090955,"Jalan Deltamas Boulevard, Cikarang",0.2084,Satu arah (u -> v)
+OSM-R4,195,E08067,11883090955,1782518161,"Jalan Deltamas Boulevard, Cikarang",0.04017,Satu arah (u -> v)
+OSM-R4,196,E25039,1782518161,3418842677,"Jalan Deltamas Boulevard, Cikarang",0.28115,Satu arah (u -> v)
+OSM-R4,197,E24923,3418842677,1782518147,"Jalan Deltamas Boulevard, Cikarang",0.03262,Satu arah (u -> v)
+OSM-R4,198,E16072,1782518147,1782518140,"Jalan Deltamas Boulevard, Cikarang",0.01687,Satu arah (u -> v)
+OSM-R4,199,E16075,1782518140,1782518142,Jalan Deltamas Boulevard,0.02659,Satu arah (u -> v)
+OSM-R4,200,E16073,1782518142,1782518149,"Jalan Deltamas Boulevard, Cikarang",0.0168,Satu arah (u -> v)
+OSM-R4,201,E07246,1782518149,3418842682,Jalan Deltamas Boulevard,0.04138,Satu arah (u -> v)
+OSM-R4,202,E07247,3418842682,1782518163,Jalan Deltamas Boulevard,0.27276,Satu arah (u -> v)
+OSM-R4,203,E07248,1782518163,12117144355,Jalan Deltamas Boulevard,0.00373,Satu arah (u -> v)
+OSM-R4,204,E15325,12117144355,12117144353,Tidak tersedia pada sumber,0.13945,Satu arah (u -> v)
+OSM-R4,205,E15326,12117144353,12117144348,Tidak tersedia pada sumber,0.18477,Satu arah (u -> v)
+OSM-R4,206,E25043,12117144348,12117144347,Tidak tersedia pada sumber,0.27137,Satu arah (u -> v)
+OSM-R4,207,E25044,12117144347,5521645068,Tidak tersedia pada sumber,0.01828,Satu arah (u -> v)
+OSM-R4,208,E24056,5521645068,5521645066,Jalan Ganesha Boulevard,0.0178,Satu arah (u -> v)
+OSM-R4,209,E24057,5521645066,1782518158,Jalan Ganesha Boulevard,0.11653,Satu arah (u -> v)
+OSM-R4,210,E00431,1782518158,5521644992,Tidak tersedia pada sumber,0.33014,Satu arah (u -> v)
+OSM-R4,211,E00432,5521644992,5521644952,Tidak tersedia pada sumber,0.05974,Satu arah (u -> v)
+OSM-R4,212,E00433,5521644952,5521645080,Tidak tersedia pada sumber,0.14009,Satu arah (u -> v)
+OSM-R4,213,E00434,5521645080,6304974433,Tidak tersedia pada sumber,0.49751,Satu arah (u -> v)
+OSM-R4,214,E00435,6304974433,1782518173,Tidak tersedia pada sumber,0.01509,Satu arah (u -> v)
+OSM-R4,215,E21057,1782518173,5510073621,Tidak tersedia pada sumber,0.02204,Satu arah (u -> v)
+OSM-R5,1,E03018,4701919045,4701919047,Tidak tersedia pada sumber,0.03076,Dua arah
+OSM-R5,2,E03020,4701919047,4701917974,Tidak tersedia pada sumber,0.08666,Dua arah
+OSM-R5,3,E01331,4701917974,4701919049,Tidak tersedia pada sumber,0.0176,Dua arah
+OSM-R5,4,E11893,4701919049,5665540804,Tidak tersedia pada sumber,0.09821,Dua arah
+OSM-R5,5,E11895,5665540804,6552246303,Tidak tersedia pada sumber,0.14723,Dua arah
+OSM-R5,6,E11897,6552246303,5665540722,Tidak tersedia pada sumber,0.06251,Dua arah
+OSM-R5,7,E11899,5665540722,4701919203,Tidak tersedia pada sumber,0.19959,Dua arah
+OSM-R5,8,E11901,4701919203,6309501905,Tidak tersedia pada sumber,0.01438,Dua arah
+OSM-R5,9,E11903,6309501905,4701919368,Tidak tersedia pada sumber,0.00814,Dua arah
+OSM-R5,10,E11905,4701919368,4701919475,Tidak tersedia pada sumber,0.07518,Dua arah
+OSM-R5,11,E03637,4701919475,5665540841,Tidak tersedia pada sumber,0.00505,Dua arah
+OSM-R5,12,E16730,5665540841,4701919474,Tidak tersedia pada sumber,0.02911,Dua arah
+OSM-R5,13,E16728,4701919474,5665540840,Tidak tersedia pada sumber,0.01573,Dua arah
+OSM-R5,14,E16726,5665540840,4701919469,Tidak tersedia pada sumber,0.01667,Dua arah
+OSM-R5,15,E16734,4701919469,4701919466,Tidak tersedia pada sumber,0.03095,Dua arah
+OSM-R5,16,E16732,4701919466,4701919492,Tidak tersedia pada sumber,0.03103,Dua arah
+OSM-R5,17,E03660,4701919492,4701919456,Tidak tersedia pada sumber,0.06967,Dua arah
+OSM-R5,18,E03617,4701919456,4701919457,Tidak tersedia pada sumber,0.02748,Dua arah
+OSM-R5,19,E03615,4701919457,4701919458,Tidak tersedia pada sumber,0.03176,Dua arah
+OSM-R5,20,E03691,4701919458,7301247708,Tidak tersedia pada sumber,0.06951,Dua arah
+OSM-R5,21,E21117,7301247708,4701919496,Tidak tersedia pada sumber,0.00567,Satu arah (u -> v)
+OSM-R5,22,E21118,4701919496,8001849056,Tidak tersedia pada sumber,0.02705,Satu arah (u -> v)
+OSM-R5,23,E21438,8001849056,4701919502,Tidak tersedia pada sumber,0.01773,Satu arah (u -> v)
+OSM-R5,24,E03727,4701919502,4701919538,Tidak tersedia pada sumber,0.00963,Satu arah (u -> v)
+OSM-R5,25,E03728,4701919538,4701919518,Tidak tersedia pada sumber,0.0934,Satu arah (u -> v)
+OSM-R5,26,E03729,4701919518,4701919514,Tidak tersedia pada sumber,0.01736,Satu arah (u -> v)
+OSM-R5,27,E03730,4701919514,5461432802,Tidak tersedia pada sumber,0.13962,Satu arah (u -> v)
+OSM-R5,28,E03731,5461432802,4701918230,Tidak tersedia pada sumber,0.01958,Satu arah (u -> v)
+OSM-R5,29,E03732,4701918230,5461430849,Tidak tersedia pada sumber,0.032,Satu arah (u -> v)
+OSM-R5,30,E11158,5461430849,5461430848,Tidak tersedia pada sumber,0.01437,Satu arah (u -> v)
+OSM-R5,31,E11149,5461430848,4701918231,Tidak tersedia pada sumber,0.01075,Satu arah (u -> v)
+OSM-R5,32,E11150,4701918231,8810894299,Tidak tersedia pada sumber,0.04478,Satu arah (u -> v)
+OSM-R5,33,E11151,8810894299,4701918189,Tidak tersedia pada sumber,0.02419,Satu arah (u -> v)
+OSM-R5,34,E19780,4701918189,4701918188,Tidak tersedia pada sumber,0.01029,Dua arah
+OSM-R5,35,E01627,4701918188,5665539120,Tidak tersedia pada sumber,0.02563,Dua arah
+OSM-R5,36,E01629,5665539120,4701918131,Tidak tersedia pada sumber,0.01385,Dua arah
+OSM-R5,37,E01631,4701918131,5665540623,Tidak tersedia pada sumber,0.01569,Dua arah
+OSM-R5,38,E01633,5665540623,4701918187,Tidak tersedia pada sumber,0.01947,Dua arah
+OSM-R5,39,E19756,4701918187,4701918182,Jalan Dahliya Raya,0.13831,Dua arah
+OSM-R5,40,E01608,4701918182,4701918146,Tidak tersedia pada sumber,0.02541,Dua arah
+OSM-R5,41,E01606,4701918146,4701918143,Tidak tersedia pada sumber,0.02637,Dua arah
+OSM-R5,42,E01604,4701918143,4701918120,Tidak tersedia pada sumber,0.02633,Dua arah
+OSM-R5,43,E18454,4701918120,4701918147,Tidak tersedia pada sumber,0.00804,Dua arah
+OSM-R5,44,E12199,4701918147,4701918099,Tidak tersedia pada sumber,0.02564,Dua arah
+OSM-R5,45,E12201,4701918099,4701918109,Tidak tersedia pada sumber,0.02557,Dua arah
+OSM-R5,46,E12203,4701918109,6541880686,Tidak tersedia pada sumber,0.02561,Dua arah
+OSM-R5,47,E22733,6541880686,4701918111,Jalan Cheri 2,0.05858,Dua arah
+OSM-R5,48,E11114,4701918111,5461429400,Tidak tersedia pada sumber,0.15847,Dua arah
+OSM-R5,49,E11116,5461429400,5240563023,Tidak tersedia pada sumber,0.05519,Dua arah
+OSM-R5,50,E08497,5240563023,5665540624,Tidak tersedia pada sumber,0.02328,Dua arah
+OSM-R5,51,E08499,5665540624,6595542881,Tidak tersedia pada sumber,0.13834,Dua arah
+OSM-R5,52,E08501,6595542881,6309938596,Tidak tersedia pada sumber,0.05247,Dua arah
+OSM-R5,53,E08503,6309938596,5461433141,Tidak tersedia pada sumber,0.01497,Dua arah
+OSM-R5,54,E00068,5461433141,5461433237,Jalan Raya Cibarusah,0.00802,Dua arah
+OSM-R5,55,E12292,5461433237,5461433230,Tidak tersedia pada sumber,0.11274,Dua arah
+OSM-R5,56,E12290,5461433230,5461431006,Tidak tersedia pada sumber,0.06392,Dua arah
+OSM-R5,57,E11217,5461431006,5461431005,Tidak tersedia pada sumber,0.05088,Dua arah
+OSM-R5,58,E11219,5461431005,6309477568,Tidak tersedia pada sumber,0.10195,Dua arah
+OSM-R5,59,E11221,6309477568,5461431001,Tidak tersedia pada sumber,0.05888,Dua arah
+OSM-R5,60,E16742,5461431001,4701919939,Tidak tersedia pada sumber,0.12144,Dua arah
+OSM-R5,61,E00153,4701919939,4701919943,Tidak tersedia pada sumber,0.13218,Dua arah
+OSM-R5,62,E00155,4701919943,4701919946,Tidak tersedia pada sumber,0.06272,Dua arah
+OSM-R5,63,E00157,4701919946,4701919925,Tidak tersedia pada sumber,0.00537,Dua arah
+OSM-R5,64,E12293,4701919925,5665540687,Tidak tersedia pada sumber,0.01157,Satu arah (u -> v)
+OSM-R5,65,E12294,5665540687,4701919926,Tidak tersedia pada sumber,0.05612,Satu arah (u -> v)
+OSM-R5,66,E12295,4701919926,4701919843,Tidak tersedia pada sumber,0.04381,Satu arah (u -> v)
+OSM-R5,67,E12296,4701919843,6310400668,Tidak tersedia pada sumber,0.05321,Satu arah (u -> v)
+OSM-R5,68,E12297,6310400668,4701919851,Tidak tersedia pada sumber,0.01756,Satu arah (u -> v)
+OSM-R5,69,E12298,4701919851,5655318637,Tidak tersedia pada sumber,0.02299,Satu arah (u -> v)
+OSM-R5,70,E12299,5655318637,4701919927,Tidak tersedia pada sumber,0.02319,Satu arah (u -> v)
+OSM-R5,71,E04123,4701919927,4701919801,Jalan Al-Mukhlisin,0.11536,Dua arah
+OSM-R5,72,E09200,4701919801,6541867943,Tidak tersedia pada sumber,0.06346,Dua arah
+OSM-R5,73,E09202,6541867943,6541255950,Tidak tersedia pada sumber,0.11198,Dua arah
+OSM-R5,74,E09204,6541255950,5447368224,Tidak tersedia pada sumber,0.08786,Dua arah
+OSM-R5,75,E09206,5447368224,5447368270,Tidak tersedia pada sumber,0.06916,Dua arah
+OSM-R5,76,E09208,5447368270,6309979023,Tidak tersedia pada sumber,0.05046,Dua arah
+OSM-R5,77,E09210,6309979023,5447368271,Tidak tersedia pada sumber,0.06377,Dua arah
+OSM-R5,78,E09212,5447368271,6309657544,Tidak tersedia pada sumber,0.10279,Dua arah
+OSM-R5,79,E09214,6309657544,5447368276,Tidak tersedia pada sumber,0.22928,Dua arah
+OSM-R5,80,E09240,5447368276,8519569889,Tidak tersedia pada sumber,0.03688,Dua arah
+OSM-R5,81,E09242,8519569889,5447368284,Tidak tersedia pada sumber,0.08146,Dua arah
+OSM-R5,82,E09273,5447368284,6543902239,Tidak tersedia pada sumber,0.03732,Dua arah
+OSM-R5,83,E09271,6543902239,8496337805,Tidak tersedia pada sumber,0.05652,Dua arah
+OSM-R5,84,E09269,8496337805,5655318764,Tidak tersedia pada sumber,0.12042,Dua arah
+OSM-R5,85,E09267,5655318764,5655318768,Tidak tersedia pada sumber,0.08637,Dua arah
+OSM-R5,86,E09265,5655318768,14230304208,Tidak tersedia pada sumber,0.02068,Dua arah
+OSM-R5,87,E09263,14230304208,14230304258,Tidak tersedia pada sumber,0.09337,Dua arah
+OSM-R5,88,E09261,14230304258,4595685200,Tidak tersedia pada sumber,0.18043,Dua arah
+OSM-R5,89,E01203,4595685200,5455594058,Tidak tersedia pada sumber,0.0537,Dua arah
+OSM-R5,90,E01205,5455594058,5655318744,Tidak tersedia pada sumber,0.06285,Dua arah
+OSM-R5,91,E01207,5655318744,4595685202,Tidak tersedia pada sumber,0.04076,Dua arah
+OSM-R5,92,E01209,4595685202,5447368320,Tidak tersedia pada sumber,0.07606,Dua arah
+OSM-R5,93,E21516,5447368320,5447368321,Tidak tersedia pada sumber,0.17904,Dua arah
+OSM-R5,94,E05746,5447368321,6734224118,Tidak tersedia pada sumber,0.33611,Dua arah
+OSM-R5,95,E25212,6734224118,5471917038,Tidak tersedia pada sumber,0.1183,Dua arah
+OSM-R5,96,E25214,5471917038,7247144116,Tidak tersedia pada sumber,0.09069,Dua arah
+OSM-R5,97,E25216,7247144116,4948675541,Tidak tersedia pada sumber,0.01342,Dua arah
+OSM-R5,98,E21452,4948675541,8811327931,Tidak tersedia pada sumber,0.02623,Dua arah
+OSM-R5,99,E21454,8811327931,13197016071,Tidak tersedia pada sumber,0.0764,Dua arah
+OSM-R5,100,E21456,13197016071,6309484067,Tidak tersedia pada sumber,0.00532,Dua arah
+OSM-R5,101,E24670,6309484067,6734224128,Tidak tersedia pada sumber,0.04442,Dua arah
+OSM-R5,102,E21440,6734224128,4701920392,Tidak tersedia pada sumber,0.04685,Dua arah
+OSM-R5,103,E21442,4701920392,4701920391,Tidak tersedia pada sumber,0.11162,Dua arah
+OSM-R5,104,E21444,4701920391,4701920397,Tidak tersedia pada sumber,0.06409,Dua arah
+OSM-R5,105,E24772,4701920397,5447368574,Tidak tersedia pada sumber,0.05824,Dua arah
+OSM-R5,106,E24774,5447368574,11958901939,Tidak tersedia pada sumber,0.14813,Dua arah
+OSM-R5,107,E24776,11958901939,7247144222,Tidak tersedia pada sumber,0.06043,Dua arah
+OSM-R5,108,E20636,7247144222,11198915901,Tidak tersedia pada sumber,0.05141,Dua arah
+OSM-R5,109,E20638,11198915901,7247144214,Tidak tersedia pada sumber,0.2007,Dua arah
+OSM-R5,110,E09402,7247144214,5447368572,Tidak tersedia pada sumber,0.06469,Dua arah
+OSM-R5,111,E12740,5447368572,5461602483,Tidak tersedia pada sumber,0.00536,Dua arah
+OSM-R5,112,E12742,5461602483,4701920921,Tidak tersedia pada sumber,0.00699,Dua arah
+OSM-R5,113,E12744,4701920921,7249115445,Tidak tersedia pada sumber,0.05605,Dua arah
+OSM-R5,114,E12746,7249115445,692713353,Tidak tersedia pada sumber,0.30082,Dua arah
+OSM-R5,115,E10018,692713353,2746975538,Jalan Raya Cibarusah,0.65256,Satu arah (u -> v)
+OSM-R5,116,E08829,2746975538,6307522029,Jalan Raya Cibarusah,0.0049,Satu arah (u -> v)
+OSM-R5,117,E08830,6307522029,692713357,Jalan Raya Cibarusah,0.07604,Satu arah (u -> v)
+OSM-R5,118,E08831,692713357,6734793792,Jalan Raya Cibarusah,0.23547,Satu arah (u -> v)
+OSM-R5,119,E08832,6734793792,5447368770,Jalan Raya Cibarusah,0.01269,Satu arah (u -> v)
+OSM-R5,120,E08833,5447368770,5447368772,Jalan Raya Cibarusah,0.02401,Satu arah (u -> v)
+OSM-R5,121,E08834,5447368772,5447368940,Jalan Raya Cibarusah,0.19736,Satu arah (u -> v)
+OSM-R5,122,E24661,5447368940,5447368937,Jalan Raya Cibarusah,0.01583,Satu arah (u -> v)
+OSM-R5,123,E24658,5447368937,5455594841,Jalan Raya Cibarusah,0.1539,Satu arah (u -> v)
+OSM-R5,124,E24659,5455594841,1285642597,Jalan Raya Cibarusah,0.02358,Satu arah (u -> v)
+OSM-R5,125,E20155,1285642597,1296686284,Jalan Raya Industri,0.01528,Satu arah (u -> v)
+OSM-R5,126,E00363,1296686284,1285642484,Jalan Raya Industri,0.58782,Satu arah (u -> v)
+OSM-R5,127,E00362,1285642484,1285642538,Tidak tersedia pada sumber,0.01538,Satu arah (u -> v)
+OSM-R5,128,E00357,1285642538,1285642599,Tidak tersedia pada sumber,0.03077,Satu arah (u -> v)
+OSM-R5,129,E00282,1285642599,6307724086,Jalan Bekasi Raya,0.2431,Satu arah (u -> v)
+OSM-R5,130,E20148,6307724086,5447368983,Tidak tersedia pada sumber,0.01727,Dua arah
+OSM-R5,131,E09743,5447368983,4428677737,Jalan Inti II,1.33076,Dua arah
+OSM-R5,132,E01114,4428677737,4428677738,Jalan Industri II,0.28083,Dua arah
+OSM-R5,133,E01116,4428677738,4451361191,Jalan Industri II,0.01402,Dua arah
+OSM-R5,134,E01121,4451361191,5461602076,Jalan Raya Inti,0.01389,Satu arah (u -> v)
+OSM-R5,135,E25437,5461602076,12811566555,Jalan Palem 2,0.02917,Dua arah
+OSM-R5,136,E25435,12811566555,7012997899,Jalan Palem 2,0.27999,Satu arah (u -> v)
+OSM-R5,137,E25432,7012997899,7012997898,Jalan Karet 3,0.01362,Satu arah (u -> v)
+OSM-R5,138,E20286,7012997898,5025397740,Jalan Karet 3,0.49853,Dua arah
+OSM-R5,139,E08038,5025397740,5025397739,Jalan Karet 3,0.03202,Dua arah
+OSM-R5,140,E21491,5025397739,1333273291,Jalan Karet 3,0.17618,Dua arah
+OSM-R5,141,E13630,1333273291,6538635558,Jalan Ketapang,0.14841,Dua arah
+OSM-R5,142,E25278,6538635558,8573644868,Tidak tersedia pada sumber,0.04184,Dua arah
+OSM-R5,143,E25280,8573644868,12734194462,Tidak tersedia pada sumber,0.27118,Dua arah
+OSM-R5,144,E25282,12734194462,5507227413,Tidak tersedia pada sumber,0.01371,Dua arah
+OSM-R5,145,E23794,5507227413,11081738821,Jalan Gunung Tangkuban Perahu,0.09323,Satu arah (u -> v)
+OSM-R5,146,E23795,11081738821,4352644750,Jalan Gunung Tangkuban Perahu,0.00577,Satu arah (u -> v)
+OSM-R5,147,E23796,4352644750,1392130056,Jalan Gunung Tangkuban Perahu,0.0365,Satu arah (u -> v)
+OSM-R5,148,E23797,1392130056,4352644758,Jalan Gunung Tangkuban Perahu,0.01851,Satu arah (u -> v)
+OSM-R5,149,E23798,4352644758,1283997250,Jalan Gunung Tangkuban Perahu,0.1423,Satu arah (u -> v)
+OSM-R5,150,E05928,1283997250,1283997154,Tidak tersedia pada sumber,0.01391,Satu arah (u -> v)
+OSM-R5,151,E00288,1283997154,5025397624,Tidak tersedia pada sumber,0.15641,Satu arah (u -> v)
+OSM-R5,152,E08023,5025397624,5025397626,Tidak tersedia pada sumber,0.03084,Satu arah (u -> v)
+OSM-R5,153,E08024,5025397626,1283773726,Tidak tersedia pada sumber,0.03254,Satu arah (u -> v)
+OSM-R5,154,E00250,1283773726,1283773727,Tidak tersedia pada sumber,0.02539,Satu arah (u -> v)
+OSM-R5,155,E25288,1283773727,1392129981,Jalan Sriwijaya,0.19848,Satu arah (u -> v)
+OSM-R5,156,E25289,1392129981,1392130013,Jalan Sriwijaya,0.00838,Satu arah (u -> v)
+OSM-R5,157,E25290,1392130013,12734194496,Jalan Sriwijaya,0.17317,Satu arah (u -> v)
+OSM-R5,158,E00265,12734194496,5507227386,Jalan Sriwijaya,0.0311,Satu arah (u -> v)
+OSM-R5,159,E00266,5507227386,5507227388,Jalan Sriwijaya,0.00896,Satu arah (u -> v)
+OSM-R5,160,E00267,5507227388,1392130031,Jalan Sriwijaya,0.31044,Satu arah (u -> v)
+OSM-R5,161,E00268,1392130031,1392130058,Jalan Sriwijaya,0.00979,Satu arah (u -> v)
+OSM-R5,162,E00269,1392130058,10019437114,Jalan Sriwijaya,0.1302,Satu arah (u -> v)
+OSM-R5,163,E21306,10019437114,13957505294,Tidak tersedia pada sumber,0.02021,Satu arah (u -> v)
+OSM-R5,164,E26044,13957505294,13957505295,Tidak tersedia pada sumber,0.03875,Satu arah (u -> v)
+OSM-R5,165,E21300,13957505295,7567965473,Tidak tersedia pada sumber,0.11145,Satu arah (u -> v)
+OSM-R5,166,E21303,7567965473,7567911989,Tidak tersedia pada sumber,0.04567,Satu arah (u -> v)
+OSM-R5,167,E21292,7567911989,13712950094,Tidak tersedia pada sumber,0.09981,Satu arah (u -> v)
+OSM-R5,168,E21293,13712950094,7567905236,Tidak tersedia pada sumber,0.08223,Satu arah (u -> v)
+OSM-R5,169,E21294,7567905236,7567905282,Tidak tersedia pada sumber,0.20268,Satu arah (u -> v)
+OSM-R5,170,E21295,7567905282,7567911997,Tidak tersedia pada sumber,0.30719,Satu arah (u -> v)
+OSM-R5,171,E24314,7567911997,10027243690,Tidak tersedia pada sumber,0.01199,Satu arah (u -> v)
+OSM-R5,172,E24315,10027243690,7567911996,Tidak tersedia pada sumber,0.18558,Satu arah (u -> v)
+OSM-R5,173,E21296,7567911996,7567905233,Tidak tersedia pada sumber,0.00879,Satu arah (u -> v)
+OSM-R5,174,E21297,7567905233,7546791545,Tidak tersedia pada sumber,0.06744,Satu arah (u -> v)
+OSM-R5,175,E21298,7546791545,7298358505,Tidak tersedia pada sumber,0.42724,Dua arah
+OSM-R5,176,E21074,7298358505,7298358527,Tidak tersedia pada sumber,0.034,Satu arah (u -> v)
+OSM-R5,177,E21080,7298358527,7298358514,Tidak tersedia pada sumber,0.01962,Satu arah (u -> v)
+OSM-R5,178,E21081,7298358514,7298358518,Tidak tersedia pada sumber,0.03128,Satu arah (u -> v)
+OSM-R5,179,E23309,7298358518,7298358506,Jalan Jenderal Sudirman,0.05557,Satu arah (u -> v)
+OSM-R5,180,E23304,7298358506,10019267527,Tidak tersedia pada sumber,0.01369,Satu arah (u -> v)
+OSM-R5,181,E21076,10019267527,7298358508,Jalan Jenderal Sudirman,0.29038,Satu arah (u -> v)
+OSM-R5,182,E21077,7298358508,7298107243,Jalan Jenderal Sudirman,0.14053,Satu arah (u -> v)
+OSM-R5,183,E13800,7298107243,6800558525,Tidak tersedia pada sumber,0.22204,Dua arah
+OSM-R5,184,E13798,6800558525,5507226970,Tidak tersedia pada sumber,0.01169,Dua arah
+OSM-R5,185,E13796,5507226970,6583144786,Tidak tersedia pada sumber,0.40328,Dua arah
+OSM-R5,186,E23282,6583144786,10018967988,Tidak tersedia pada sumber,0.02684,Dua arah
+OSM-R5,187,E08466,10018967988,5507226877,Tidak tersedia pada sumber,0.41058,Dua arah
+OSM-R5,188,E24289,5507226877,11233060670,Tidak tersedia pada sumber,0.06716,Dua arah
+OSM-R5,189,E16045,11233060670,7298107266,Tidak tersedia pada sumber,0.04104,Dua arah
+OSM-R5,190,E16043,7298107266,5197538601,Tidak tersedia pada sumber,0.01749,Dua arah
+OSM-R5,191,E08467,5197538601,5507226823,Tidak tersedia pada sumber,0.20109,Dua arah
+OSM-R5,192,E13779,5507226823,5507226820,Tidak tersedia pada sumber,0.12453,Dua arah
+OSM-R5,193,E13781,5507226820,5507226818,Tidak tersedia pada sumber,0.02215,Dua arah
+OSM-R5,194,E25557,5507226818,13001182063,Tidak tersedia pada sumber,0.07321,Dua arah
+OSM-R5,195,E13788,13001182063,5507226827,Tidak tersedia pada sumber,0.01988,Dua arah
+OSM-R5,196,E13786,5507226827,5507226832,Tidak tersedia pada sumber,0.15446,Dua arah
+OSM-R5,197,E07196,5507226832,5507226045,Jalan Raya Tegal Danas,0.10581,Satu arah (u -> v)
+OSM-R5,198,E13586,5507226045,5507226046,Tidak tersedia pada sumber,0.01159,Dua arah
+OSM-R5,199,E07189,5507226046,5646760067,Jalan Raya Tegal Danas,0.10049,Satu arah (u -> v)
+OSM-R5,200,E07190,5646760067,4644076306,Jalan Raya Tegal Danas,0.03038,Satu arah (u -> v)
+OSM-R5,201,E07191,4644076306,7247047715,Jalan Raya Tegal Danas,0.26785,Satu arah (u -> v)
+OSM-R5,202,E07192,7247047715,1782518105,Jalan Deltamas Boulevard,0.41586,Satu arah (u -> v)
+OSM-R5,203,E25974,1782518105,1782518140,Jalan Deltamas Boulevard,0.26905,Satu arah (u -> v)
+OSM-R5,204,E16075,1782518140,1782518142,Jalan Deltamas Boulevard,0.02659,Satu arah (u -> v)
+OSM-R5,205,E24055,1782518142,5521645068,Jalan Ganesha Boulevard,0.36384,Satu arah (u -> v)
+OSM-R5,206,E15365,5521645068,5521645058,Tidak tersedia pada sumber,0.1505,Satu arah (u -> v)
+OSM-R5,207,E20323,5521645058,7039691084,Tidak tersedia pada sumber,0.01393,Satu arah (u -> v)
+OSM-R5,208,E20324,7039691084,7039691087,Tidak tersedia pada sumber,0.01393,Satu arah (u -> v)
+OSM-R5,209,E20325,7039691087,7039691098,Tidak tersedia pada sumber,0.05572,Satu arah (u -> v)
+OSM-R5,210,E20307,7039691098,11286864541,Tidak tersedia pada sumber,0.30214,Satu arah (u -> v)
+OSM-R5,211,E20308,11286864541,11286864555,Tidak tersedia pada sumber,0.03333,Satu arah (u -> v)
+OSM-R5,212,E20309,11286864555,11286864520,Tidak tersedia pada sumber,0.02062,Satu arah (u -> v)
+OSM-R5,213,E20300,11286864520,11286864521,Tidak tersedia pada sumber,0.01361,Satu arah (u -> v)
+OSM-R5,214,E20301,11286864521,13063969320,Tidak tersedia pada sumber,0.04542,Satu arah (u -> v)
+OSM-R5,215,E20302,13063969320,5521644986,Tidak tersedia pada sumber,0.18082,Satu arah (u -> v)
+OSM-R5,216,E15339,5521644986,10901054273,Tidak tersedia pada sumber,0.04936,Dua arah
+OSM-R5,217,E21019,10901054273,10901054259,Tidak tersedia pada sumber,0.01616,Satu arah (u -> v)
+OSM-R5,218,E21020,10901054259,10901054265,Tidak tersedia pada sumber,0.48257,Satu arah (u -> v)
+OSM-R5,219,E21021,10901054265,10901054269,Tidak tersedia pada sumber,0.03553,Satu arah (u -> v)
+OSM-R5,220,E21022,10901054269,10901054272,Tidak tersedia pada sumber,0.01418,Satu arah (u -> v)
+OSM-R5,221,E21052,10901054272,10901054268,Tidak tersedia pada sumber,0.02044,Satu arah (u -> v)
+OSM-R5,222,E21053,10901054268,10901054266,Tidak tersedia pada sumber,0.0259,Satu arah (u -> v)
+OSM-R5,223,E21054,10901054266,10901054262,Tidak tersedia pada sumber,0.17357,Satu arah (u -> v)
+OSM-R5,224,E21055,10901054262,10901054260,Tidak tersedia pada sumber,0.14595,Satu arah (u -> v)
+OSM-R5,225,E21056,10901054260,1782518173,Tidak tersedia pada sumber,0.04107,Satu arah (u -> v)
+OSM-R5,226,E21057,1782518173,5510073621,Tidak tersedia pada sumber,0.02204,Satu arah (u -> v)
